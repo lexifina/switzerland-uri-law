@@ -1,0 +1,4 @@
+# Zuständigkeit für Festsetzung von Enteignungs-Entschädigungen
+Vom 27.06.1931
+Das Eidgenössische Justiz- und Polizeidepartement macht mit Schreiben vom 11. Juni darauf aufmerksam, dass die Behörden oder Amtsstellen bezeichnet werden sollen, die nach Artikel 15 des BG über die Enteignung vom 20. Juni 1930 zuständig sind zur Festsetzung des Ersatzes für den Schaden, der aus vorbereitenden Handlungen für die Enteignungen, wie Begehungen, Planaufnahmen, Aussteckungen und Vermessungen, entsteht, und bemerkt, es möge die Übertragung dieser Aufgabe an die Behörden als praktisch erscheinen, welche gemäss Artikel 44 des Elektrizitätsgesetzes vom 24. Juni 1902 die Entschädigung für die mit Rücksicht auf elektrische Leitungen notwendige Beseitigung von Baumästen zu bestimmen haben.
+In Erwägung, dass für die Bestimmungen der Entschädigung gemäss Artikel 44 des Elektrizitätsgesetzes die Gemeinderäte bezeichnet worden sind, beschliesst der Regierungsrat:
