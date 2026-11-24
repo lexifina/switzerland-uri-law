@@ -1,0 +1,21 @@
+{
+ "corpus": "ch/uri/acts",
+ "path": "switzerland/uri/acts",
+ "scope": "selected-acts",
+ "acts": 377,
+ "future_branch": "zukunft",
+ "publisher": "Kanton Uri, RB (rechtsbuch.ur.ch)",
+ "name": "Uri",
+ "language": "de",
+ "coverage": "377 acts of Uri with every dated version the source gives (407 versions), in force from 1869-05-02 to 2026-10-30",
+ "history": "in-force",
+ "history_from": "1869-05-02",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-11-24",
+ "record_note": "Texts from Kanton Uri, RB (rechtsbuch.ur.ch).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Art(ikel|\\.) ?{n}([^0-9a-z]|$)"
+ }
+}
