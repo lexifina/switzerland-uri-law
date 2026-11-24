@@ -1,6 +1,6 @@
 # How this repository was made (Uri)
 
-This file is written by the build on 2026-10-30, the day the source data was retrieved.
+This file is written by the build on 2026-11-24, the day the source data was retrieved.
 
 ## Sources
 
@@ -331,20 +331,82 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `70-3121` | Reglement zum Bundesgesetz über das Gewerbe der Reisenden | 1 | 2003-08-01 to 2003-08-01 |
 | `70-3915-geldspielverordnung-gsv` | Verordnung über Geldspiele | 1 | 2021-01-01 to 2021-01-01 |
 | `70-3917-geldspielreglement-gsr` | Reglement über Geldspiele | 1 | 2024-10-01 to 2024-10-01 |
+| `2-2235` | Leistung der Amtseide | 1 | 1869-05-02 to 1869-05-02 |
+| `2-3121-go` | Geschäftsordnung des Landrats | 2 | 2022-01-01 to 2026-01-01 |
+| `3-2101-rahmenvereinbarung-irv` | Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich | 1 | 2007-05-11 to 2007-05-11 |
+| `3-2201` | Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen vom 10. Dezember 1948 | 1 | 1950-11-23 to 1950-11-23 |
+| `3-2625` | Interkantonale Vereinbarung über den Salzverkauf in der Schweiz | 1 | 1975-10-01 to 1975-10-01 |
+| `3-3111-ivob` | Interkantonale Vereinbarung über das öffentliche Beschaffungswesen | 1 | 2023-06-01 to 2023-06-01 |
+| `3-3222` | Zuständigkeit für Festsetzung von Enteignungs-Entschädigungen | 1 | 1931-07-09 to 1931-07-09 |
+| `3-8314` | Übereinkunft betreffend die Polizeitransporte | 1 | 1910-01-01 to 1910-01-01 |
+| `3-8317-polizeikonkordat-zentralschweiz` | Konkordat über die Grundlagen der Polizeizusammenarbeit in der Zentralschweiz | 1 | 2010-11-30 to 2010-11-30 |
+| `3-8319` | Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen | 1 | 2010-01-01 to 2010-01-01 |
+| `3-8321` | Konkordat über Errichtung und Betrieb einer Interkantonalen Polizeischule Hitzkirch | 1 | 2004-12-08 to 2004-12-08 |
+| `3-9322` | Konkordat über die Kosten des Strafvollzugs | 1 | 1944-10-12 to 1944-10-12 |
+| `3-9324-strafvollzugskonkordat` | Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz | 1 | 2008-01-01 to 2008-01-01 |
+| `3-9334` | Vereinbarung über die Mitbenutzung des Untersuchungs- und Strafgefängnisses des Kantons Nidwalden durch den Kanton Uri | 1 | 1987-04-26 to 1987-04-26 |
+| `9-2119` | Tarifordnung der Kindes- und Erwachsenenschutzbehörde | 1 | 2013-01-01 to 2013-01-01 |
+| `9-3102` | Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht | 1 | 2005-04-01 to 2005-04-01 |
+| `9-3103` | Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA): Ausführungsbestimmungen über die berufliche Vorsorge | 1 | 2006-01-01 to 2006-01-01 |
+| `10-1131` | Konkordat über die Schulkoordination | 1 | 1971-02-10 to 1971-02-10 |
+| `10-1315` | Kreditbeschluss zu einem Kantonsbeitrag für den Betrieb des Didaktischen Zentrums Uri | 1 | 1996-06-28 to 1996-06-28 |
+| `10-1451` | Vorschriften über die Erziehung und Förderung der Volksschüler | 1 | 2004-08-01 to 2004-08-01 |
+| `10-1613` | Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik | 1 | 2011-01-01 to 2011-01-01 |
+| `10-2403-mar` | Verordnung des Bundesrates / Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen | 1 | 2007-08-01 to 2007-08-01 |
+| `10-2911-hfsv` | Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen | 1 | 2014-01-01 to 2014-01-01 |
+| `10-2912` | Interkantonale Vereinbarung über den schweizerischen Hochschulbereich | 1 | 2015-01-01 to 2015-01-01 |
+| `10-2915` | Zentralschweizer Fachhochschul-Vereinbarung | 1 | 2013-01-01 to 2013-01-01 |
+| `10-2917` | Zentralschweizer Fachhochschul-Verordnung | 1 | 2023-01-01 to 2023-01-01 |
+| `10-3101` | Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen | 1 | 2013-01-01 to 2013-01-01 |
+| `10-5120` | Reservat für alpine Flora im Gebiet Waldnacht-Surenen | 1 | 1968-05-30 to 1968-05-30 |
+| `10-5121` | Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf | 1 | 2009-07-01 to 2009-07-01 |
+| `20-1103` | Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen | 1 | 1942-04-30 to 1942-04-30 |
+| `20-1511` | Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes und des Bundesgesetzes gegen die Schwarzarbeit | 1 | 2007-05-01 to 2007-05-01 |
+| `20-2205` | Pflegeheimliste für den Kanton Uri | 1 | 2023-10-01 to 2023-10-01 |
+| `20-3231-psychiatriekonkordat` | Konkordat der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung | 1 | 2017-07-01 to 2017-07-01 |
+| `20-3235` | Spitalliste Akutsomatik und Rehabilitation des Kantons Uri | 1 | 2023-01-01 to 2023-01-01 |
+| `20-3236` | Spitalliste Psychiatrie des Kantons Uri | 1 | 2024-01-01 to 2024-01-01 |
+| `20-3237-weiterbildungsfinanzierung-wfv` | Interkantonale Vereinbarung über die Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung | 1 | 2024-01-01 to 2024-01-01 |
+| `20-3481-ivse` | Interkantonale Vereinbarung für soziale Einrichtungen | 1 | 2008-01-01 to 2008-01-01 |
+| `30-2125-nareg-vo` | Verordnung zum Register über die Gesundheitsfachpersonen NAREG | 1 | 2022-02-01 to 2022-02-01 |
+| `30-2315` | Konkordat betreffend das Laboratorium der Urkantone | 1 | 2009-01-01 to 2009-01-01 |
+| `30-2317` | Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone | 1 | 2010-01-01 to 2010-01-01 |
+| `40-1117-ivhb` | Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe | 1 | 2012-01-01 to 2012-01-01 |
+| `40-1215` | Rahmenkredit für das Hochwasserschutz-Mehrjahresprogramm 1983–1992 | 1 | 1982-11-28 to 1982-11-28 |
+| `40-1216` | Beschluss über den Rahmenkredit für das Hochwasserschutzprogramm 1993 | 1 | 1993-01-01 to 1993-01-01 |
+| `40-1217` | Kreditbeschluss über den Rahmenkredit für das Hochwasserschutzprogramm Uri | 1 | 2009-02-09 to 2009-02-09 |
+| `40-1218-ivrv` | Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees | 1 | 2007-09-19 to 2007-09-19 |
+| `40-3231` | Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee | 1 | 1979-12-12 to 1979-12-12 |
+| `40-3233` | Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee | 1 | 2023-09-01 to 2023-09-01 |
+| `40-3235` | Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden | 1 | 2006-01-01 to 2006-01-01 |
+| `40-7511` | Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur | 1 | 2004-01-01 to 2004-01-01 |
+| `50-1132` | Massnahmen gegen die Landzerstückelung im Zusammenhang mit dem Nationalstrassenbau | 1 | 1962-08-27 to 1962-08-27 |
+| `50-1151` | Landratsbeschluss über die Klasseneinteilung der Strassen | 1 | 2010-04-01 to 2010-04-01 |
+| `50-2101` | Vollzug des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken | 1 | 1935-10-03 to 1935-10-03 |
+| `50-2211` | Interkantonale Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee | 1 | 1998-07-01 to 1998-07-01 |
+| `50-4111` | Ausführungsbestimmungen zum Bundesgesetz über die Luftfahrt | 1 | 2011-01-01 to 2011-01-01 |
+| `60-1131` | Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft | 1 | 2002-01-01 to 2002-01-01 |
+| `60-2131-alpfahrtsvorschriften` | Reglement über die Viehsömmerung | 1 | 2012-03-01 to 2012-03-01 |
+| `70-1612-covid-19-hartefallerlass` | Erlass über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie | 1 | 2022-01-22 to 2022-01-22 |
+| `70-1811-ivth` | Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse | 1 | 2003-02-04 to 2003-02-04 |
+| `70-3911-gsk` | Konkordat Gesamtschweizerisches Geldspielkonkordat | 1 | 2021-01-01 to 2021-01-01 |
+| `70-3912-ikv-2020` | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | 1 | 2021-01-01 to 2021-01-01 |
 
-The build made 341 commits:
+The build made 402 commits:
 
 | Commits | Kind |
 | ---: | --- |
-| 317 | first version of an act |
-| 24 | one law on its in-force day |
+| 173 | baseline texts where the record starts |
+| 229 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
+| 0 | corrections to the existing record |
+| 0 | printing or layout changes |
 
 Other counts:
-- 0 commits on the branch `zukunft`: laws not yet in force on 2026-10-30.
-- 3 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 519 laws in the record.
-- 512 tags.
+- 0 commits on the branch `zukunft`: laws not yet in force on 2026-11-24.
+- 12 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
+- 562 laws in the record.
+- 617 tags.
 
 ## Dates
 
@@ -356,13 +418,13 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `16e6c7aded15e9320f58b5811655d99ad7d918e675b369d8f610fe20beb0e31b` (4855877 bytes).
-- Builder blob hashes (`git hash-object`): `build.py` `3024ff164c261807dfc4d5b7b1b4a2cde4357da1`, `check.py` `5d719354ea4c62d240c93d2cae446307d81d9e81`, `on.py` `aff48cf1b68d50c7ba8f399ca32261871c301824`.
-- Python 3.14.4; git version 2.53.0.
+- Corpus: sha256 `321281f07055347ccc31fd7963af11bdeb87f73567844bdc4b3721b4e3bb8dda` (5565210 bytes).
+- Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
+- Python 3.14.0; git version 2.52.0.windows.1.
 
 ## Checks
 
-346 versions of 317 acts read back from git on the day each took effect and on the day before: 0 mismatches. Trailers: 0 commits whose trailers git cannot parse. Health: 0 merge commits on main, 0 commit dates that go backwards, 0 commits dated after the build.
+Not yet run for this build.
 
 No second build of this corpus has been compared yet.
 
@@ -376,7 +438,7 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The scripts that read the sources and build this repository were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
