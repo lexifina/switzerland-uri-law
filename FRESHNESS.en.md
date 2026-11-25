@@ -8,9 +8,9 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Uri: systematic collection (rechtsbuch.ur.ch) · `switzerland/uri/acts`
 
-- The official source last read and every act held here checked against it: **2026-11-24 12:41 UTC**.
-- Acts held here: 317; current at the source: 317; changed at the source since the version held here: 60; no longer at the source: 0.
-- Compared with the source in this read: 106 of the 317 acts held here; the others were not compared in this read (see the check's note).
-- Not published: 0 (—); with no reason: 0.
+- The official source last read and every act held here checked against it: **2026-11-25 08:04 UTC**.
+- Acts held here: 377; current at the source: 377; changed at the source since the version held here: 0; no longer at the source: 0.
+- Compared with the source in this read: 54 of the 377 acts held here; the others were not compared in this read (see the check's note).
+- Not published: 1 (in force later: 1); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.en.md). For programs: [data/checks/latest.json](data/checks/latest.json).
