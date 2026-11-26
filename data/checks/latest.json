@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25T08:29:25Z",
+ "generated": "2026-11-26T07:20:56Z",
  "latest": {
   "lexwork-uri|switzerland/uri/acts": {
    "attempt": 1,
@@ -23,13 +23,13 @@
     "repo": 377,
     "source_in_scope": 377
    },
-   "check_id": "ch-lexwork-uri-20261125T080249Z",
+   "check_id": "ch-lexwork-uri-20261126T065813Z",
    "commits": null,
    "corpus": "switzerland/uri/acts",
    "error": null,
-   "finished": "2026-11-25T08:04:42Z",
+   "finished": "2026-11-26T07:00:14Z",
    "flags": [],
-   "gap": 1,
+   "gap": 2,
    "note": "rechtsbuch.ur.ch: index of 379 acts (379 in force); held 377; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 54 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -37,7 +37,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 106,
+   "requests": 114,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -47,7 +47,7 @@
    },
    "snapshot": "379 entries, 379 in force (rechtsbuch.ur.ch)",
    "source": "lexwork-uri",
-   "started": "2026-11-25T08:02:49Z",
+   "started": "2026-11-26T06:58:13Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -68,7 +68,7 @@
     "not_compared_why": null,
     "ok": true,
     "swept": 54,
-    "versions_checked": 57,
+    "versions_checked": 59,
     "versions_differ": 0
    }
   }
