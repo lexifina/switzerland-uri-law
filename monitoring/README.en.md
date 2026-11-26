@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Uri only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-25 08:04 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 106 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason.
+**Last check:** 2026-11-26 07:00 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 114 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Uri: systematic collection (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | daily | 2026-11-25 08:04 UTC | no change | watched |
+| [Uri: systematic collection (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | daily | 2026-11-26 07:00 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-26 06:58](checks/2026-11.md#ch-lexwork-uri-20261126t065813z) | lexwork-uri | 114 | 0 | 0 | 0 | 2 (0) | no change | — |
 | [2026-11-25 08:02](checks/2026-11.md#ch-lexwork-uri-20261125t080249z) | lexwork-uri | 106 | 0 | 0 | 0 | 1 (0) | no change | — |
 | [2026-11-24 12:33](checks/2026-11.md#ch-lexwork-uri-20261124t123318z) | lexwork-uri | 228 | 60 | 0 | 0 | 0 (0) | changes found | [62](https://github.com/lexifina/switzerland-uri-law/compare/232471411a07...8c339179b3da) |
 
