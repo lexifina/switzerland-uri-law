@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Uri: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-11-26 07:00 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 114 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 2 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-11-27 06:57 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 105 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Uri: Systematische Sammlung (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | täglich | 2026-11-26 07:00 UTC | keine Änderung | beobachtet |
+| [Uri: Systematische Sammlung (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | täglich | 2026-11-27 06:57 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-27 06:55](checks/2026-11.md#ch-lexwork-uri-20261127t065522z) | lexwork-uri | 105 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 | [2026-11-26 06:58](checks/2026-11.md#ch-lexwork-uri-20261126t065813z) | lexwork-uri | 114 | 0 | 0 | 0 | 2 (0) | keine Änderung | — |
 | [2026-11-25 08:02](checks/2026-11.md#ch-lexwork-uri-20261125t080249z) | lexwork-uri | 106 | 0 | 0 | 0 | 1 (0) | keine Änderung | — |
 | [2026-11-24 12:33](checks/2026-11.md#ch-lexwork-uri-20261124t123318z) | lexwork-uri | 228 | 60 | 0 | 0 | 0 (0) | Änderungen gefunden | [62](https://github.com/lexifina/switzerland-uri-law/compare/232471411a07...8c339179b3da) |
