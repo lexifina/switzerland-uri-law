@@ -426,6 +426,12 @@
     "9-3103"
    ],
    "sha256": "80bef72ee4f45cffb7b3f83b66ffd69bbc09d7d03d742c95df23b1de0b9642eb"
+  },
+  "95-watch-20261129-001.json": {
+   "acts": [
+    "40-3111-jagdverordnung-kjsv"
+   ],
+   "sha256": "6c712086cce881b10ddde27efd1e151c4a01ea841b8d22246b51365629d5212a"
   }
  },
  "schema": 1
