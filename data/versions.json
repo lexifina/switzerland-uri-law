@@ -4525,12 +4525,21 @@
    "versions": [
     {
      "from": "2024-02-01",
+     "to": "2025-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 57,
+     "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3111/versions/1036",
+     "sha256": "72032209fbaa4dc0c6ebb63741126001dc1ba94b4f8193ee2221307053f22372"
+    },
+    {
+     "from": "2026-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 57,
+     "units": 56,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3111",
-     "sha256": "0be080572afef3044c0e4c2af33334c16c6c87cd6ba70e718157c49d6d39a63c"
+     "sha256": "1ccecf0dd0ad0bd8801898fc7c37526b794ea3b1b70601b39726ef4027529051"
     }
    ]
   },

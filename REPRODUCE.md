@@ -1,6 +1,6 @@
 # How this repository was made (Uri)
 
-This file is written by the build on 2026-11-24, the day the source data was retrieved.
+This file is written by the build on 2026-11-29, the day the source data was retrieved.
 
 ## Sources
 
@@ -268,7 +268,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `40-2111-kwv` | Kantonale Waldverordnung | 1 | 2019-04-01 to 2019-04-01 |
 | `40-2115` | Kantonales Waldreglement | 1 | 2020-01-01 to 2020-01-01 |
 | `40-2211` | Verordnung über das Beerensammeln | 1 | 1932-07-15 to 1932-07-15 |
-| `40-3111-jagdverordnung-kjsv` | Verordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | 1 | 2024-02-01 to 2024-02-01 |
+| `40-3111-jagdverordnung-kjsv` | Verordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel | 2 | 2024-02-01 to 2026-01-01 |
 | `40-3121-jagdbetriebsvorschriften` | Reglement über die Ausübung der Jagd | 1 | 2024-06-01 to 2024-06-01 |
 | `40-3152` | Reglement über den Jagdlehrgang und die Jägerprüfung | 1 | 2025-01-01 to 2025-01-01 |
 | `40-3154` | Reglement über die Kontrolle und das Einschiessen von Jagdwaffen | 1 | 2020-03-15 to 2020-03-15 |
@@ -392,21 +392,21 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `70-3911-gsk` | Konkordat Gesamtschweizerisches Geldspielkonkordat | 1 | 2021-01-01 to 2021-01-01 |
 | `70-3912-ikv-2020` | Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen | 1 | 2021-01-01 to 2021-01-01 |
 
-The build made 402 commits:
+The build made 403 commits:
 
 | Commits | Kind |
 | ---: | --- |
 | 173 | baseline texts where the record starts |
-| 229 | named laws, court decisions and treaties |
+| 230 | named laws, court decisions and treaties |
 | 0 | changes no amendment note explains, credited to the publisher |
 | 0 | corrections to the existing record |
 | 0 | printing or layout changes |
 
 Other counts:
-- 0 commits on the branch `zukunft`: laws not yet in force on 2026-11-24.
+- 0 commits on the branch `zukunft`: laws not yet in force on 2026-11-29.
 - 12 commits dated 1 January 1970: in force before 1970, with the real day in their `In-force` trailer.
-- 562 laws in the record.
-- 617 tags.
+- 563 laws in the record.
+- 619 tags.
 
 ## Dates
 
@@ -418,7 +418,7 @@ When a law gives no date of its own, the default rule applies: Each version is d
 
 `tools/build.py` turns the corpus into this history in one pass: one commit per law, on the day it took effect. The same corpus always gives the same commit hashes. `tools/check_repo.py` reads every version back from git and compares it with the corpus. `tools/on.py` shows the law as it stood on any date. The corpus format is described in `tools/SCHEMA.md`.
 
-- Corpus: sha256 `321281f07055347ccc31fd7963af11bdeb87f73567844bdc4b3721b4e3bb8dda` (5565210 bytes).
+- Corpus: sha256 `bca25e0843d2986f2560d4ca62c53d071d623e2f5cbbd95fbfc9682427f248bb` (5610119 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `3ed15ed797641367480d7d9c7e1a7c0b0f34d538`, `check.py` `e340718c28cd5b0edbe37bdeab1aac31427ada66`, `on.py` `467264bb286660494d9b93836dbef5109b4fa759`.
 - Python 3.14.0; git version 2.52.0.windows.1.
 
