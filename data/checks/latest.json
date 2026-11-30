@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:00:52Z",
+ "generated": "2026-11-30T07:06:39Z",
  "latest": {
   "lexwork-uri|switzerland/uri/acts": {
    "attempt": 1,
@@ -13,73 +13,55 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 54,
-    "current": 376,
+    "checked": 56,
+    "current": 377,
     "gone": 0,
     "held": 377,
     "not_at_source": 0,
     "out_of_scope": 2,
-    "pending": 1,
+    "pending": 0,
     "repo": 377,
     "source_in_scope": 377
    },
-   "check_id": "ch-lexwork-uri-20261129T064004Z",
-   "commits": {
-    "count": 2,
-    "from": "f625e607299cb7b2e287692a2e642f2c7ef7d500",
-    "to": "5d73c1a1ce5c409bc292b4a379bc0e1a4305cb89"
-   },
+   "check_id": "ch-lexwork-uri-20261130T064726Z",
+   "commits": null,
    "corpus": "switzerland/uri/acts",
    "error": null,
-   "finished": "2026-11-29T06:42:16Z",
+   "finished": "2026-11-30T06:49:25Z",
    "flags": [
     {
-     "detail": "2 of 58 texts differ from the source",
+     "detail": "2 of 63 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 0,
-   "note": "rechtsbuch.ur.ch: index of 379 acts (379 in force); held 377; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 54 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
-   "outcome": "changed",
+   "note": "rechtsbuch.ur.ch: index of 379 acts (379 in force); held 377; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 56 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "outcome": "no-change",
    "published": {
     "added": [],
-    "changed": [
-     "40.3111"
-    ],
+    "changed": [],
     "removed": []
    },
-   "requests": 113,
+   "requests": 114,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
     "added": [],
-    "changed": [
-     "40.3111"
-    ],
+    "changed": [],
     "removed": []
    },
    "snapshot": "379 entries, 379 in force (rechtsbuch.ur.ch)",
    "source": "lexwork-uri",
-   "started": "2026-11-29T06:40:04Z",
+   "started": "2026-11-30T06:47:26Z",
    "unexplained": 0,
    "update": {
-    "append": {
-     "commits": 1,
-     "corrections": null,
-     "extended_acts": [
-      "40-3111-jagdverordnung-kjsv"
-     ],
-     "new_acts": []
-    },
     "left_for_next_check": 0,
     "letters_check_dropped": {},
     "new": 0,
     "nothing_new": 0,
-    "parts": [
-     "95-watch-20261129-001.json"
-    ],
+    "parts": [],
     "pdf_only": 0,
-    "re_read": 1,
+    "re_read": 0,
     "unreadable": 0
    },
    "verify": {
@@ -89,12 +71,12 @@
      "40.7213 (40-7213-env): 2026-10-01"
     ],
     "held": 377,
-    "method": "each act compared this check (54 of 377: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.ur.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (56 of 377: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.ur.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 54,
-    "versions_checked": 58,
+    "swept": 56,
+    "versions_checked": 63,
     "versions_differ": 2
    }
   }
