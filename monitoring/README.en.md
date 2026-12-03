@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Uri only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-02 06:25 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 64 addresses read; 0 added, 0 changed, 0 removed; no change; 1 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-03 06:14 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 64 addresses read; 0 added, 0 changed, 0 removed; no change; 2 not published, 0 of them with no reason. Flags: `verify-differ`, `audit-disagrees`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Uri: systematic collection (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | daily | 2026-12-02 06:25 UTC | no change | watched |
+| [Uri: systematic collection (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | daily | 2026-12-03 06:14 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-03 06:13](checks/2026-12.md#ch-lexwork-uri-20261203t061344z) | lexwork-uri | 64 | 0 | 0 | 0 | 2 (0) | no change `verify-differ` `audit-disagrees` | — |
 | [2026-12-02 06:23](checks/2026-12.md#ch-lexwork-uri-20261202t062355z) | lexwork-uri | 64 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:49](checks/2026-12.md#ch-lexwork-uri-20261201t064951z) | lexwork-uri | 69 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:47](checks/2026-11.md#ch-lexwork-uri-20261130t064726z) | lexwork-uri | 114 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
