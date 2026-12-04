@@ -1,14 +1,12 @@
 {
- "generated": "2026-12-03T06:27:37Z",
+ "generated": "2026-12-04T06:31:49Z",
  "latest": {
   "lexwork-uri|switzerland/uri/acts": {
    "attempt": 1,
    "audit": {
-    "examples": [
-     "40.7211: 72% of the held version's words found in the collection's PDF"
-    ],
-    "match_neither": 1,
-    "match_new": 4,
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 5,
     "match_old": 0,
     "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
     "sampled": 5,
@@ -25,22 +23,18 @@
     "repo": 377,
     "source_in_scope": 377
    },
-   "check_id": "ch-lexwork-uri-20261203T061344Z",
+   "check_id": "ch-lexwork-uri-20261204T061742Z",
    "commits": null,
    "corpus": "switzerland/uri/acts",
    "error": null,
-   "finished": "2026-12-03T06:14:59Z",
+   "finished": "2026-12-04T06:18:57Z",
    "flags": [
     {
-     "detail": "2 of 62 texts differ from the source",
+     "detail": "3 of 60 texts differ from the source",
      "flag": "verify-differ"
-    },
-    {
-     "detail": "1 of 5 read again by a second route disagree",
-     "flag": "audit-disagrees"
     }
    ],
-   "gap": 2,
+   "gap": 0,
    "note": "rechtsbuch.ur.ch: index of 379 acts (379 in force); held 377; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 56 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
@@ -58,7 +52,7 @@
    },
    "snapshot": "379 entries, 379 in force (rechtsbuch.ur.ch)",
    "source": "lexwork-uri",
-   "started": "2026-12-03T06:13:44Z",
+   "started": "2026-12-04T06:17:42Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -73,6 +67,7 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
+     "10.5127 (10-5127): 2023-05-01",
      "40.7211 (40-7211-eng): 2026-10-01",
      "40.7213 (40-7213-env): 2026-10-01"
     ],
@@ -82,8 +77,8 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 56,
-    "versions_checked": 62,
-    "versions_differ": 2
+    "versions_checked": 60,
+    "versions_differ": 3
    }
   }
  },
