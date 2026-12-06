@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:25:18Z",
+ "generated": "2026-12-06T06:34:45Z",
  "latest": {
   "lexwork-uri|switzerland/uri/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 57,
+    "checked": 55,
     "current": 377,
     "gone": 0,
     "held": 377,
@@ -23,26 +23,26 @@
     "repo": 377,
     "source_in_scope": 377
    },
-   "check_id": "ch-lexwork-uri-20261205T061154Z",
+   "check_id": "ch-lexwork-uri-20261206T062135Z",
    "commits": null,
    "corpus": "switzerland/uri/acts",
    "error": null,
-   "finished": "2026-12-05T06:13:09Z",
+   "finished": "2026-12-06T06:22:49Z",
    "flags": [
     {
-     "detail": "3 of 60 texts differ from the source",
+     "detail": "3 of 59 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
-   "gap": 0,
-   "note": "rechtsbuch.ur.ch: index of 379 acts (379 in force); held 377; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 57 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "gap": 1,
+   "note": "rechtsbuch.ur.ch: index of 379 acts (379 in force); held 377; 0 in force and in scope not held yet, 2 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 55 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 65,
+   "requests": 63,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "379 entries, 379 in force (rechtsbuch.ur.ch)",
    "source": "lexwork-uri",
-   "started": "2026-12-05T06:11:54Z",
+   "started": "2026-12-06T06:21:35Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -67,17 +67,17 @@
    "verify": {
     "cycle_days": 7,
     "examples": [
-     "10.5127 (10-5127): 2023-05-01",
      "40.7211 (40-7211-eng): 2026-10-01",
-     "40.7213 (40-7213-env): 2026-10-01"
+     "40.7213 (40-7213-env): 2026-10-01",
+     "10.5127 (10-5127): 2023-05-01"
     ],
     "held": 377,
-    "method": "each act compared this check (57 of 377: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.ur.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (55 of 377: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from rechtsbuch.ur.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 57,
-    "versions_checked": 60,
+    "swept": 55,
+    "versions_checked": 59,
     "versions_differ": 3
    }
   }
