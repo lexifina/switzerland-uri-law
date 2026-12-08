@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Uri only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-07 06:17 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 65 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-08 06:19 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 65 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Uri: systematic collection (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | daily | 2026-12-07 06:17 UTC | no change | watched |
+| [Uri: systematic collection (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | daily | 2026-12-08 06:19 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-08 06:17](checks/2026-12.md#ch-lexwork-uri-20261208t061747z) | lexwork-uri | 65 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-07 06:15](checks/2026-12.md#ch-lexwork-uri-20261207t061550z) | lexwork-uri | 65 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-06 06:21](checks/2026-12.md#ch-lexwork-uri-20261206t062135z) | lexwork-uri | 63 | 0 | 0 | 0 | 1 (0) | no change `verify-differ` | — |
 | [2026-12-05 06:11](checks/2026-12.md#ch-lexwork-uri-20261205t061154z) | lexwork-uri | 65 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
