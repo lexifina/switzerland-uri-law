@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Uri: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-09 16:13 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 65 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 1 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-10 00:44 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 65 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 2 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Uri: Systematische Sammlung (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | täglich | 2026-12-09 16:13 UTC | keine Änderung | beobachtet |
+| [Uri: Systematische Sammlung (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | täglich | 2026-12-10 00:44 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-10 00:43](checks/2026-12.md#ch-lexwork-uri-20261210t004300z) | lexwork-uri | 65 | 0 | 0 | 0 | 2 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 16:12](checks/2026-12.md#ch-lexwork-uri-20261209t161231z) | lexwork-uri | 65 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 06:17](checks/2026-12.md#ch-lexwork-uri-20261208t061747z) | lexwork-uri | 65 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-07 06:15](checks/2026-12.md#ch-lexwork-uri-20261207t061550z) | lexwork-uri | 65 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
