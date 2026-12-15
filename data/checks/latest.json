@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-14T15:11:25Z",
+ "generated": "2026-12-15T15:10:57Z",
  "latest": {
   "lexwork-uri|switzerland/uri/acts": {
-   "attempt": 9,
+   "attempt": 8,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-uri-20261214T150735Z",
+   "check_id": "ch-lexwork-uri-20261215T150709Z",
    "commits": null,
    "corpus": "switzerland/uri/acts",
    "error": "RuntimeError: switzerland-uri-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-14T15:07:39Z",
+   "finished": "2026-12-15T15:07:10Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-uri",
-   "started": "2026-12-14T15:07:35Z",
+   "started": "2026-12-15T15:07:09Z",
    "unexplained": 0,
    "verify": null
   }
