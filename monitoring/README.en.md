@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Uri only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-17 15:07 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-18 23:39 UTC, Uri: systematic collection (rechtsbuch.ur.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,11 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-18 23:39](checks/2026-12.md#ch-lexwork-uri-20261218t233950z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 11:07](checks/2026-12.md#ch-lexwork-uri-20261218t110745z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 09:07](checks/2026-12.md#ch-lexwork-uri-20261218t090707z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 08:07](checks/2026-12.md#ch-lexwork-uri-20261218t080710z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-18 05:48](checks/2026-12.md#ch-lexwork-uri-20261218t054839z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 15:07](checks/2026-12.md#ch-lexwork-uri-20261217t150728z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 14:08](checks/2026-12.md#ch-lexwork-uri-20261217t140807z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-17 13:07](checks/2026-12.md#ch-lexwork-uri-20261217t130727z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
