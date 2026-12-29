@@ -2,7 +2,7 @@
  "acts": [
   {
    "slug": "1-1101",
-   "path": "1-1101",
+   "path": "1/1-1101",
    "id": null,
    "eli": null,
    "title": "Verfassung des Kantons Uri",
@@ -23,7 +23,7 @@
   },
   {
    "slug": "1-1111-geg",
-   "path": "1-1111-geg",
+   "path": "1/1-1111-geg",
    "id": "CRS AB 07.10.2016",
    "eli": null,
    "title": "Gemeindegesetz",
@@ -44,7 +44,7 @@
   },
   {
    "slug": "1-4121-kantonales-burgerrechtsgesetz-kbug",
-   "path": "1-4121-kantonales-burgerrechtsgesetz-kbug",
+   "path": "1/1-4121-kantonales-burgerrechtsgesetz-kbug",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Kantons- und Gemeindebürgerrecht",
@@ -65,7 +65,7 @@
   },
   {
    "slug": "1-4201-kantonales-registerharmonisierungsgesetz-krg",
-   "path": "1-4201-kantonales-registerharmonisierungsgesetz-krg",
+   "path": "1/1-4201-kantonales-registerharmonisierungsgesetz-krg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Harmonisierung amtlicher Register",
@@ -86,7 +86,7 @@
   },
   {
    "slug": "1-4211",
-   "path": "1-4211",
+   "path": "1/1-4211",
    "id": null,
    "eli": null,
    "title": "Gesetz über Niederlassung und Aufenthalt der Schweizer",
@@ -107,7 +107,7 @@
   },
   {
    "slug": "2-1201-wavg",
-   "path": "2-1201-wavg",
+   "path": "2/2-1201-wavg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die geheimen Wahlen, Abstimmungen und die Volksrechte",
@@ -128,7 +128,7 @@
   },
   {
    "slug": "2-1205-proporzgesetz",
-   "path": "2-1205-proporzgesetz",
+   "path": "2/2-1205-proporzgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Verhältniswahl des Landrates",
@@ -149,7 +149,7 @@
   },
   {
    "slug": "2-2221-gbb",
-   "path": "2-2221-gbb",
+   "path": "2/2-2221-gbb",
    "id": null,
    "eli": null,
    "title": "Gesetz zur Besetzung von Behörden",
@@ -170,7 +170,7 @@
   },
   {
    "slug": "2-2321-ausstandsgesetz-aug",
-   "path": "2-2321-ausstandsgesetz-aug",
+   "path": "2/2-2321-ausstandsgesetz-aug",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Ausstand",
@@ -191,7 +191,7 @@
   },
   {
    "slug": "2-2511-kantonales-datenschutzgesetz-kdsg",
-   "path": "2-2511-kantonales-datenschutzgesetz-kdsg",
+   "path": "2/2-2511-kantonales-datenschutzgesetz-kdsg",
    "id": "CRS AB 02.06.2023",
    "eli": null,
    "title": "Gesetz über den Schutz von Personendaten",
@@ -212,7 +212,7 @@
   },
   {
    "slug": "2-2711-offentlichkeitsgesetz-oeg",
-   "path": "2-2711-offentlichkeitsgesetz-oeg",
+   "path": "2/2-2711-offentlichkeitsgesetz-oeg",
    "id": "CRS AB 21.04.2006",
    "eli": null,
    "title": "Gesetz über das Öffentlichkeitsprinzip",
@@ -233,7 +233,7 @@
   },
   {
    "slug": "2-3221-gerichtsorganisationsgesetz-gog",
-   "path": "2-3221-gerichtsorganisationsgesetz-gog",
+   "path": "2/2-3221-gerichtsorganisationsgesetz-gog",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Organisation der richterlichen Behörden",
@@ -254,7 +254,7 @@
   },
   {
    "slug": "3-1310-publikationsgesetz-pug",
-   "path": "3-1310-publikationsgesetz-pug",
+   "path": "3/3-1310-publikationsgesetz-pug",
    "id": "CRS AB 29.10.2021",
    "eli": null,
    "title": "Gesetz über die amtliche Publikation",
@@ -275,7 +275,7 @@
   },
   {
    "slug": "3-2110",
-   "path": "3-2110",
+   "path": "3/3-2110",
    "id": "CRS AB 01.06.2018",
    "eli": null,
    "title": "Gesetz zum Haushaltsgleichgewicht des Kantons Uri",
@@ -296,7 +296,7 @@
   },
   {
    "slug": "3-2131-filag",
-   "path": "3-2131-filag",
+   "path": "3/3-2131-filag",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden",
@@ -317,7 +317,7 @@
   },
   {
    "slug": "3-2211-steuergesetz-stg",
-   "path": "3-2211-steuergesetz-stg",
+   "path": "3/3-2211-steuergesetz-stg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die direkten Steuern im Kanton Uri",
@@ -338,7 +338,7 @@
   },
   {
    "slug": "3-3211-expropriationsgesetz",
-   "path": "3-3211-expropriationsgesetz",
+   "path": "3/3-3211-expropriationsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Enteignung",
@@ -359,7 +359,7 @@
   },
   {
    "slug": "3-6201-bevolkerungsschutzgesetz-bsg",
-   "path": "3-6201-bevolkerungsschutzgesetz-bsg",
+   "path": "3/3-6201-bevolkerungsschutzgesetz-bsg",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Bevölkerungsschutz im Kanton Uri",
@@ -380,7 +380,7 @@
   },
   {
    "slug": "3-8111-polg",
-   "path": "3-8111-polg",
+   "path": "3/3-8111-polg",
    "id": null,
    "eli": null,
    "title": "Polizeigesetz",
@@ -401,7 +401,7 @@
   },
   {
    "slug": "3-9211",
-   "path": "3-9211",
+   "path": "3/3-9211",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Strafgesetzbuches",
@@ -422,7 +422,7 @@
   },
   {
    "slug": "9-2111-eg-zgb",
-   "path": "9-2111-eg-zgb",
+   "path": "9/9-2111-eg-zgb",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches",
@@ -443,7 +443,7 @@
   },
   {
    "slug": "9-2113-eg-kesr",
-   "path": "9-2113-eg-kesr",
+   "path": "9/9-2113-eg-kesr",
    "id": "CRS AB 09.09.2011",
    "eli": null,
    "title": "Gesetz über die Einführung des Kindes- und Erwachsenenschutzrechts",
@@ -464,7 +464,7 @@
   },
   {
    "slug": "9-2421-eg-schkg",
-   "path": "9-2421-eg-schkg",
+   "path": "9/9-2421-eg-schkg",
    "id": "CRS AB 25.10.1996",
    "eli": null,
    "title": "Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs",
@@ -485,7 +485,7 @@
   },
   {
    "slug": "9-3401-gbg",
-   "path": "9-3401-gbg",
+   "path": "9/9-3401-gbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Grundbuch",
@@ -506,7 +506,7 @@
   },
   {
    "slug": "10-1111-bildungsgesetz",
-   "path": "10-1111-bildungsgesetz",
+   "path": "1/10-1111-bildungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über Schule und Bildung",
@@ -527,7 +527,7 @@
   },
   {
    "slug": "10-4211-schwimmbadfinanzierungsgesetz",
-   "path": "10-4211-schwimmbadfinanzierungsgesetz",
+   "path": "1/10-4211-schwimmbadfinanzierungsgesetz",
    "id": "CRS AB 04.03.2016",
    "eli": null,
    "title": "Gesetz über die finanzielle Unterstützung des Schwimmbads Altdorf",
@@ -548,7 +548,7 @@
   },
   {
    "slug": "10-5101",
-   "path": "10-5101",
+   "path": "1/10-5101",
    "id": null,
    "eli": null,
    "title": "Gesetz über den Natur- und Heimatschutz",
@@ -569,7 +569,7 @@
   },
   {
    "slug": "10-7111-kantonales-kinder-und-jugendforderungsgesetz-kkjfg",
-   "path": "10-7111-kantonales-kinder-und-jugendforderungsgesetz-kkjfg",
+   "path": "1/10-7111-kantonales-kinder-und-jugendforderungsgesetz-kkjfg",
    "id": "CRS AB 05.02.2016",
    "eli": null,
    "title": "Gesetz über die Förderung von Kindern und Jugendlichen im Kanton Uri",
@@ -590,7 +590,7 @@
   },
   {
    "slug": "10-8111-kulturforderungsgesetz-kfg",
-   "path": "10-8111-kulturforderungsgesetz-kfg",
+   "path": "1/10-8111-kulturforderungsgesetz-kfg",
    "id": "CRS AB 01.04.2021",
    "eli": null,
    "title": "Gesetz über die Förderung der Kultur im Kanton Uri",
@@ -611,7 +611,7 @@
   },
   {
    "slug": "20-2231",
-   "path": "20-2231",
+   "path": "2/20-2231",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Langzeitpflege",
@@ -632,7 +632,7 @@
   },
   {
    "slug": "20-2421",
-   "path": "20-2421",
+   "path": "2/20-2421",
    "id": "CRS AB 19.10.2007",
    "eli": null,
    "title": "Gesetz über die Ergänzungsleistungen zur AHV/IV",
@@ -653,7 +653,7 @@
   },
   {
    "slug": "20-2511-fzg",
-   "path": "20-2511-fzg",
+   "path": "2/20-2511-fzg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Familienzulagen",
@@ -674,7 +674,7 @@
   },
   {
    "slug": "20-3221-ksug",
-   "path": "20-3221-ksug",
+   "path": "2/20-3221-ksug",
    "id": "CRS AB 10.02.2017",
    "eli": null,
    "title": "Gesetz über das Kantonsspital Uri",
@@ -695,7 +695,7 @@
   },
   {
    "slug": "20-3421-sozialhilfegesetz",
-   "path": "20-3421-sozialhilfegesetz",
+   "path": "2/20-3421-sozialhilfegesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die öffentliche Sozialhilfe",
@@ -716,7 +716,7 @@
   },
   {
    "slug": "20-3461-alimentenbevorschussungsgesetz",
-   "path": "20-3461-alimentenbevorschussungsgesetz",
+   "path": "2/20-3461-alimentenbevorschussungsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Bevorschussung von Unterhaltsbeiträgen",
@@ -737,7 +737,7 @@
   },
   {
    "slug": "30-2111-gg",
-   "path": "30-2111-gg",
+   "path": "3/30-2111-gg",
    "id": null,
    "eli": null,
    "title": "Gesundheitsgesetz",
@@ -758,7 +758,7 @@
   },
   {
    "slug": "30-3111-fsg",
-   "path": "30-3111-fsg",
+   "path": "3/30-3111-fsg",
    "id": "CRS AB 01.12.1996",
    "eli": null,
    "title": "Gesetz über den Feuerschutz",
@@ -779,7 +779,7 @@
   },
   {
    "slug": "40-1111-pbg",
-   "path": "40-1111-pbg",
+   "path": "4/40-1111-pbg",
    "id": null,
    "eli": null,
    "title": "Planungs- und Baugesetz",
@@ -800,7 +800,7 @@
   },
   {
    "slug": "40-1211-wbg",
-   "path": "40-1211-wbg",
+   "path": "4/40-1211-wbg",
    "id": null,
    "eli": null,
    "title": "Wasserbaugesetz",
@@ -821,7 +821,7 @@
   },
   {
    "slug": "40-1225",
-   "path": "40-1225",
+   "path": "4/40-1225",
    "id": null,
    "eli": null,
    "title": "Gesetz über das Reussdelta",
@@ -842,7 +842,7 @@
   },
   {
    "slug": "40-1401",
-   "path": "40-1401",
+   "path": "4/40-1401",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Staatshilfe bei Elementarschäden",
@@ -863,7 +863,7 @@
   },
   {
    "slug": "40-1402-gebaudeversicherungsgesetz-gvg",
-   "path": "40-1402-gebaudeversicherungsgesetz-gvg",
+   "path": "4/40-1402-gebaudeversicherungsgesetz-gvg",
    "id": "CRS AB 08.04.2022",
    "eli": null,
    "title": "Gesetz über die obligatorische Gebäudeversicherung",
@@ -884,7 +884,7 @@
   },
   {
    "slug": "40-4101-gng",
-   "path": "40-4101-gng",
+   "path": "4/40-4101-gng",
    "id": "CRS AB 17.01.1992",
    "eli": null,
    "title": "Gewässernutzungsgesetz",
@@ -905,7 +905,7 @@
   },
   {
    "slug": "40-5111-bug",
-   "path": "40-5111-bug",
+   "path": "4/40-5111-bug",
    "id": "CRS AB 20.10.1995",
    "eli": null,
    "title": "Gesetz über das Bergregal und die Nutzung des Untergrundes",
@@ -926,7 +926,7 @@
   },
   {
    "slug": "40-7011-kug",
-   "path": "40-7011-kug",
+   "path": "4/40-7011-kug",
    "id": null,
    "eli": null,
    "title": "Kantonales Umweltgesetz",
@@ -947,7 +947,7 @@
   },
   {
    "slug": "40-7211-eng",
-   "path": "40-7211-eng",
+   "path": "4/40-7211-eng",
    "id": "CRS AB 12.03.1999",
    "eli": null,
    "title": "Energiegesetz des Kantons Uri",
@@ -968,7 +968,7 @@
   },
   {
    "slug": "50-1111-strg",
-   "path": "50-1111-strg",
+   "path": "5/50-1111-strg",
    "id": "CRS AB 01.03.2013",
    "eli": null,
    "title": "Strassengesetz",
@@ -989,7 +989,7 @@
   },
   {
    "slug": "50-1161-kantonales-fuss-und-wanderweggesetz-kfwg",
-   "path": "50-1161-kantonales-fuss-und-wanderweggesetz-kfwg",
+   "path": "5/50-1161-kantonales-fuss-und-wanderweggesetz-kfwg",
    "id": null,
    "eli": null,
    "title": "Gesetz über Fuss- und Wanderwege",
@@ -1010,7 +1010,7 @@
   },
   {
    "slug": "50-1411",
-   "path": "50-1411",
+   "path": "5/50-1411",
    "id": "CRS AB 18.03.1994",
    "eli": null,
    "title": "Gesetz über die Strassenverkehrssteuern",
@@ -1031,7 +1031,7 @@
   },
   {
    "slug": "50-5111-verkehrsgesetz",
-   "path": "50-5111-verkehrsgesetz",
+   "path": "5/50-5111-verkehrsgesetz",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des öffentlichen Verkehrs",
@@ -1052,7 +1052,7 @@
   },
   {
    "slug": "70-1311-ukbg",
-   "path": "70-1311-ukbg",
+   "path": "7/70-1311-ukbg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Urner Kantonalbank",
@@ -1073,7 +1073,7 @@
   },
   {
    "slug": "70-1421-lsg",
-   "path": "70-1421-lsg",
+   "path": "7/70-1421-lsg",
    "id": "CRS AB 20.12.2002",
    "eli": null,
    "title": "Gesetz über den Ladenschluss und die Sonntagsruhe",
@@ -1094,7 +1094,7 @@
   },
   {
    "slug": "70-1611-wfg",
-   "path": "70-1611-wfg",
+   "path": "7/70-1611-wfg",
    "id": null,
    "eli": null,
    "title": "Wirtschaftsförderungsgesetz",
@@ -1115,7 +1115,7 @@
   },
   {
    "slug": "70-2111-gwg",
-   "path": "70-2111-gwg",
+   "path": "7/70-2111-gwg",
    "id": "CRS AB 23.10.1998",
    "eli": null,
    "title": "Gastwirtschaftsgesetz",
@@ -1136,7 +1136,7 @@
   },
   {
    "slug": "70-2411-tourismusgesetz-tourg",
-   "path": "70-2411-tourismusgesetz-tourg",
+   "path": "7/70-2411-tourismusgesetz-tourg",
    "id": null,
    "eli": null,
    "title": "Gesetz über die Förderung des Tourismus",
@@ -1157,7 +1157,7 @@
   },
   {
    "slug": "1-1205",
-   "path": "1-1205",
+   "path": "1/1-1205",
    "id": null,
    "eli": null,
    "title": "Reglement zur Fachstelle für Frauenfragen der kantonalen Verwaltung und zum Bundesgesetz über die Gleichstellung von Frau und Mann",
@@ -1178,7 +1178,7 @@
   },
   {
    "slug": "1-4123",
-   "path": "1-4123",
+   "path": "1/1-4123",
    "id": "CRS AB 10.02.2017",
    "eli": null,
    "title": "Verordnung über die Eignungsvoraussetzungen für das Kantons- und Gemeindebürgerrecht",
@@ -1199,7 +1199,7 @@
   },
   {
    "slug": "1-4125-aur",
-   "path": "1-4125-aur",
+   "path": "1/1-4125-aur",
    "id": null,
    "eli": null,
    "title": "Reglement zum Ausweisgesetz",
@@ -1220,7 +1220,7 @@
   },
   {
    "slug": "1-4205-krgr",
-   "path": "1-4205-krgr",
+   "path": "1/1-4205-krgr",
    "id": null,
    "eli": null,
    "title": "Reglement zum Kantonalen Registerharmonisierungsgesetz",
@@ -1241,7 +1241,7 @@
   },
   {
    "slug": "1-4215",
-   "path": "1-4215",
+   "path": "1/1-4215",
    "id": "CRS AB 28.02.1986",
    "eli": null,
    "title": "Reglement über Niederlassung und Aufenthalt der Schweizer",
@@ -1262,7 +1262,7 @@
   },
   {
    "slug": "1-4221",
-   "path": "1-4221",
+   "path": "1/1-4221",
    "id": null,
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die Ausländerinnen und Ausländer und über die Integration und zum Asylgesetz",
@@ -1283,7 +1283,7 @@
   },
   {
    "slug": "1-4231",
-   "path": "1-4231",
+   "path": "1/1-4231",
    "id": "CRS AB 15.07.2022",
    "eli": null,
    "title": "Reglement über den Fonds «Programm S»",
@@ -1304,7 +1304,7 @@
   },
   {
    "slug": "2-1203",
-   "path": "2-1203",
+   "path": "2/2-1203",
    "id": "CRS AB 11.12.2009",
    "eli": null,
    "title": "Reglement über das Stimmregister für Auslandschweizerinnen und Auslandschweizer",
@@ -1325,7 +1325,7 @@
   },
   {
    "slug": "2-2251",
-   "path": "2-2251",
+   "path": "2/2-2251",
    "id": null,
    "eli": null,
    "title": "Nebenamtsverordnung",
@@ -1346,7 +1346,7 @@
   },
   {
    "slug": "2-2345-vrpv",
-   "path": "2-2345-vrpv",
+   "path": "2/2-2345-vrpv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Verwaltungsrechtspflege",
@@ -1367,7 +1367,7 @@
   },
   {
    "slug": "2-2347",
-   "path": "2-2347",
+   "path": "2/2-2347",
    "id": "CRS AB 21.06.2002",
    "eli": null,
    "title": "Reglement über die berufsmässige Vertretung in Steuer- und Sozialversicherungssachen vor Obergericht",
@@ -1388,7 +1388,7 @@
   },
   {
    "slug": "2-3111-landratsverordnung-lrv",
-   "path": "2-3111-landratsverordnung-lrv",
+   "path": "2/2-3111-landratsverordnung-lrv",
    "id": "CRS AB 29.04.2005",
    "eli": null,
    "title": "Verordnung über den Landrat",
@@ -1409,7 +1409,7 @@
   },
   {
    "slug": "2-3225",
-   "path": "2-3225",
+   "path": "2/2-3225",
    "id": null,
    "eli": null,
    "title": "Reglement über die Justizverwaltung",
@@ -1430,7 +1430,7 @@
   },
   {
    "slug": "2-3227",
-   "path": "2-3227",
+   "path": "2/2-3227",
    "id": "CRS AB 20.12.2019",
    "eli": null,
    "title": "Reglement über die Bildung der Spruchkörper der verwaltungsrechtlichen Abteilung des Obergerichts",
@@ -1451,7 +1451,7 @@
   },
   {
    "slug": "2-3229",
-   "path": "2-3229",
+   "path": "2/2-3229",
    "id": "CRS AB 12.03.2023",
    "eli": null,
    "title": "Reglement über die Zuständigkeit der Landgerichtspräsidien I und II Uri",
@@ -1472,7 +1472,7 @@
   },
   {
    "slug": "2-3231-gerichtsgebuhrenverordnung-ggebv",
-   "path": "2-3231-gerichtsgebuhrenverordnung-ggebv",
+   "path": "2/2-3231-gerichtsgebuhrenverordnung-ggebv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Gebühren und Entschädigungen vor Gerichtsbehörden",
@@ -1493,7 +1493,7 @@
   },
   {
    "slug": "2-3232-gerichtsgebuhrenreglement-ggebr",
-   "path": "2-3232-gerichtsgebuhrenreglement-ggebr",
+   "path": "2/2-3232-gerichtsgebuhrenreglement-ggebr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Gebühren und Entschädigungen vor Gerichtsbehörden",
@@ -1514,7 +1514,7 @@
   },
   {
    "slug": "2-3243",
-   "path": "2-3243",
+   "path": "2/2-3243",
    "id": "CRS AB 07.05.2021",
    "eli": null,
    "title": "Reglement über die Akkreditierung von Medienschaffenden an den Urner Gerichten",
@@ -1535,7 +1535,7 @@
   },
   {
    "slug": "2-3320",
-   "path": "2-3320",
+   "path": "2/2-3320",
    "id": "CRS AB 12.10.2018",
    "eli": null,
    "title": "Verordnung zur versuchsweisen Weiterführung der Kostenlenkung im Personalbereich mittels Globalbudget",
@@ -1556,7 +1556,7 @@
   },
   {
    "slug": "2-3321-organisationsverordnung",
-   "path": "2-3321-organisationsverordnung",
+   "path": "2/2-3321-organisationsverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Organisation der Regierungs- und der Verwaltungstätigkeit",
@@ -1577,7 +1577,7 @@
   },
   {
    "slug": "2-3322-organisationsreglement-orr",
-   "path": "2-3322-organisationsreglement-orr",
+   "path": "2/2-3322-organisationsreglement-orr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Organisation der Regierungs- und der Verwaltungstätigkeit",
@@ -1598,7 +1598,7 @@
   },
   {
    "slug": "2-3323",
-   "path": "2-3323",
+   "path": "2/2-3323",
    "id": null,
    "eli": null,
    "title": "Reglement über die Koordination im Verwaltungsverfahren",
@@ -1619,7 +1619,7 @@
   },
   {
    "slug": "2-3325-vorsorgeverordnung-vvr",
-   "path": "2-3325-vorsorgeverordnung-vvr",
+   "path": "2/2-3325-vorsorgeverordnung-vvr",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Vorsorge für Mitglieder des Regierungsrates",
@@ -1640,7 +1640,7 @@
   },
   {
    "slug": "2-3327",
-   "path": "2-3327",
+   "path": "2/2-3327",
    "id": null,
    "eli": null,
    "title": "Reglement über die Unterschriftsberechtigung",
@@ -1661,7 +1661,7 @@
   },
   {
    "slug": "2-3331-parkplatzreglement",
-   "path": "2-3331-parkplatzreglement",
+   "path": "2/2-3331-parkplatzreglement",
    "id": "CRS AB 05.06.2020",
    "eli": null,
    "title": "Reglement über die Benützung von Parkplätzen der Kantonsverwaltung und der kantonalen Schulen",
@@ -1682,7 +1682,7 @@
   },
   {
    "slug": "2-4211-pv",
-   "path": "2-4211-pv",
+   "path": "2/2-4211-pv",
    "id": null,
    "eli": null,
    "title": "Personalverordnung",
@@ -1703,7 +1703,7 @@
   },
   {
    "slug": "2-4213-pr",
-   "path": "2-4213-pr",
+   "path": "2/2-4213-pr",
    "id": null,
    "eli": null,
    "title": "Personalreglement",
@@ -1724,7 +1724,7 @@
   },
   {
    "slug": "2-4215",
-   "path": "2-4215",
+   "path": "2/2-4215",
    "id": null,
    "eli": null,
    "title": "Reglement über die Mitarbeiterinnen- und Mitarbeitergespräche",
@@ -1745,7 +1745,7 @@
   },
   {
    "slug": "2-4219-rap",
-   "path": "2-4219-rap",
+   "path": "2/2-4219-rap",
    "id": "CRS AB 04.11.2022",
    "eli": null,
    "title": "Reglement über die angepassten Arbeitsplätze",
@@ -1766,7 +1766,7 @@
   },
   {
    "slug": "2-4221-pensionskassenverordnung-pkv",
-   "path": "2-4221-pensionskassenverordnung-pkv",
+   "path": "2/2-4221-pensionskassenverordnung-pkv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Pensionskasse Uri",
@@ -1787,7 +1787,7 @@
   },
   {
    "slug": "3-1311-publikationsreglement-pur",
-   "path": "3-1311-publikationsreglement-pur",
+   "path": "3/3-1311-publikationsreglement-pur",
    "id": "CRS AB 05.11.2021",
    "eli": null,
    "title": "Reglement über die amtliche Publikation",
@@ -1808,7 +1808,7 @@
   },
   {
    "slug": "3-2111-fhv",
-   "path": "3-2111-fhv",
+   "path": "3/3-2111-fhv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Finanzhaushalt des Kantons Uri",
@@ -1829,7 +1829,7 @@
   },
   {
    "slug": "3-2115",
-   "path": "3-2115",
+   "path": "3/3-2115",
    "id": null,
    "eli": null,
    "title": "Reglement über das Rechnungswesen der Einwohnergemeinden",
@@ -1850,7 +1850,7 @@
   },
   {
    "slug": "3-2117",
-   "path": "3-2117",
+   "path": "3/3-2117",
    "id": "CRS AB 11.10.2019",
    "eli": null,
    "title": "Reglement über den Fonds Integrationsagenda",
@@ -1871,7 +1871,7 @@
   },
   {
    "slug": "3-2119",
-   "path": "3-2119",
+   "path": "3/3-2119",
    "id": "CRS AB 04.09.2020",
    "eli": null,
    "title": "Reglement über den Solidaritätsfonds im Zusammenhang mit der Zusammenarbeitsvereinbarung zwischen dem Kanton, den Gemeinden und dem SRK",
@@ -1892,7 +1892,7 @@
   },
   {
    "slug": "3-2141-zlr",
-   "path": "3-2141-zlr",
+   "path": "3/3-2141-zlr",
    "id": "CRS AB 07.12.2007",
    "eli": null,
    "title": "Reglement über die Zentrumsleistungen",
@@ -1913,7 +1913,7 @@
   },
   {
    "slug": "3-2213",
-   "path": "3-2213",
+   "path": "3/3-2213",
    "id": "CRS AB 26.02.2016",
    "eli": null,
    "title": "Reglement über die Besteuerung nach dem Aufwand",
@@ -1934,7 +1934,7 @@
   },
   {
    "slug": "3-2214-quellensteuerreglement-qstr",
-   "path": "3-2214-quellensteuerreglement-qstr",
+   "path": "3/3-2214-quellensteuerreglement-qstr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Quellensteuer und das vereinfachte Abrechnungsverfahren",
@@ -1955,7 +1955,7 @@
   },
   {
    "slug": "3-2217-liegenschaftskostenreglement-lkr",
-   "path": "3-2217-liegenschaftskostenreglement-lkr",
+   "path": "3/3-2217-liegenschaftskostenreglement-lkr",
    "id": "CRS AB 24.01.2020",
    "eli": null,
    "title": "Reglement über den Abzug der Kosten von Liegenschaften des Privatvermögens",
@@ -1976,7 +1976,7 @@
   },
   {
    "slug": "3-2218-ekor",
-   "path": "3-2218-ekor",
+   "path": "3/3-2218-ekor",
    "id": "CRS AB 14.12.2018",
    "eli": null,
    "title": "Reglement über die Entschädigung und Kostenbeteiligung zwischen Kanton und Gemeinden im Steuerwesen",
@@ -1997,7 +1997,7 @@
   },
   {
    "slug": "3-2219-steuerbezugsreglement-bezr",
-   "path": "3-2219-steuerbezugsreglement-bezr",
+   "path": "3/3-2219-steuerbezugsreglement-bezr",
    "id": null,
    "eli": null,
    "title": "Reglement über den allgemeinen Steuerbezug und das Abrechnungsverfahren",
@@ -2018,7 +2018,7 @@
   },
   {
    "slug": "3-2225",
-   "path": "3-2225",
+   "path": "3/3-2225",
    "id": "CRS AB 13.12.2024",
    "eli": null,
    "title": "Reglement über die elektronische Einreichung der Steuererklärung und die elektronische Aufbewahrung und Archivierung von Steuerakten",
@@ -2039,7 +2039,7 @@
   },
   {
    "slug": "3-2227-schatzungsreglement-schar",
-   "path": "3-2227-schatzungsreglement-schar",
+   "path": "3/3-2227-schatzungsreglement-schar",
    "id": "CRS AB 31.01.2025",
    "eli": null,
    "title": "Reglement über die Schätzung, die Festlegung der Eigenmiet- und Steuerwerte sowie das Bewertungsverfahren für nichtlandwirtschaftliche Grundstücke",
@@ -2060,7 +2060,7 @@
   },
   {
    "slug": "3-2402-dbgr",
-   "path": "3-2402-dbgr",
+   "path": "3/3-2402-dbgr",
    "id": null,
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die direkte Bundessteuer",
@@ -2081,7 +2081,7 @@
   },
   {
    "slug": "3-2403-vstgr",
-   "path": "3-2403-vstgr",
+   "path": "3/3-2403-vstgr",
    "id": null,
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die Verrechnungssteuer",
@@ -2102,7 +2102,7 @@
   },
   {
    "slug": "3-2404-pstar",
-   "path": "3-2404-pstar",
+   "path": "3/3-2404-pstar",
    "id": null,
    "eli": null,
    "title": "Reglement zur Verordnung über die pauschale Steueranrechnung",
@@ -2123,7 +2123,7 @@
   },
   {
    "slug": "3-2512",
-   "path": "3-2512",
+   "path": "3/3-2512",
    "id": null,
    "eli": null,
    "title": "Gebührenverordnung",
@@ -2144,7 +2144,7 @@
   },
   {
    "slug": "3-2521",
-   "path": "3-2521",
+   "path": "3/3-2521",
    "id": null,
    "eli": null,
    "title": "Gebührenreglement",
@@ -2165,7 +2165,7 @@
   },
   {
    "slug": "3-3115-submissionsreglement",
-   "path": "3-3115-submissionsreglement",
+   "path": "3/3-3115-submissionsreglement",
    "id": "CRS AB 31.05.2024",
    "eli": null,
    "title": "Reglement über den Vollzug der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen",
@@ -2186,7 +2186,7 @@
   },
   {
    "slug": "3-6110",
-   "path": "3-6110",
+   "path": "3/3-6110",
    "id": "CRS AB 24.12.1998",
    "eli": null,
    "title": "Verordnung über die Aufhebung von Militärrecht",
@@ -2207,7 +2207,7 @@
   },
   {
    "slug": "3-6115-mwr",
-   "path": "3-6115-mwr",
+   "path": "3/3-6115-mwr",
    "id": null,
    "eli": null,
    "title": "Reglement über das Militär und den Wehrpflichtersatz",
@@ -2228,7 +2228,7 @@
   },
   {
    "slug": "3-6205-zivilschutzreglement-zsr",
-   "path": "3-6205-zivilschutzreglement-zsr",
+   "path": "3/3-6205-zivilschutzreglement-zsr",
    "id": null,
    "eli": null,
    "title": "Reglement über den Zivilschutz im Kanton Uri",
@@ -2249,7 +2249,7 @@
   },
   {
    "slug": "3-6207-kafur-reglement-kfsr",
-   "path": "3-6207-kafur-reglement-kfsr",
+   "path": "3/3-6207-kafur-reglement-kfsr",
    "id": "CRS AB 22.12.2006",
    "eli": null,
    "title": "Reglement über den kantonalen Führungsstab Uri",
@@ -2270,7 +2270,7 @@
   },
   {
    "slug": "3-6301",
-   "path": "3-6301",
+   "path": "3/3-6301",
    "id": "CRS AB 06.10.2000",
    "eli": null,
    "title": "Verordnung über die Organisation und die Aufgaben der wirtschaftlichen Landesversorgung",
@@ -2291,7 +2291,7 @@
   },
   {
    "slug": "3-8115",
-   "path": "3-8115",
+   "path": "3/3-8115",
    "id": null,
    "eli": null,
    "title": "Videoverordnung",
@@ -2312,7 +2312,7 @@
   },
   {
    "slug": "3-8127-polr",
-   "path": "3-8127-polr",
+   "path": "3/3-8127-polr",
    "id": "CRS AB 30.04.2010",
    "eli": null,
    "title": "Polizeireglement",
@@ -2333,7 +2333,7 @@
   },
   {
    "slug": "3-8325",
-   "path": "3-8325",
+   "path": "3/3-8325",
    "id": "CRS AB 26.03.2010",
    "eli": null,
    "title": "Reglement zur Umsetzung des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -2354,7 +2354,7 @@
   },
   {
    "slug": "3-8327",
-   "path": "3-8327",
+   "path": "3/3-8327",
    "id": "CRS AB 29.01.2021",
    "eli": null,
    "title": "Reglement über die Überwachung des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren",
@@ -2375,7 +2375,7 @@
   },
   {
    "slug": "3-9213",
-   "path": "3-9213",
+   "path": "3/3-9213",
    "id": "CRS AB 25.10.2002",
    "eli": null,
    "title": "Reglement über den straflosen Schwangerschaftsabbruch",
@@ -2396,7 +2396,7 @@
   },
   {
    "slug": "3-9223-ordnungsbussenreglement-obr",
-   "path": "3-9223-ordnungsbussenreglement-obr",
+   "path": "3/3-9223-ordnungsbussenreglement-obr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Erhebung von Ordnungsbussen",
@@ -2417,7 +2417,7 @@
   },
   {
    "slug": "3-9321-vsmv",
-   "path": "3-9321-vsmv",
+   "path": "3/3-9321-vsmv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den Straf- und Massnahmenvollzug",
@@ -2438,7 +2438,7 @@
   },
   {
    "slug": "3-9323",
-   "path": "3-9323",
+   "path": "3/3-9323",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Strafregister, die Leumundsberichte und die Leumundszeugnisse",
@@ -2459,7 +2459,7 @@
   },
   {
    "slug": "9-2115",
-   "path": "9-2115",
+   "path": "9/9-2115",
    "id": null,
    "eli": null,
    "title": "Reglement über die berufsmässige Ehe- und Partnerschaftsvermittlung",
@@ -2480,7 +2480,7 @@
   },
   {
    "slug": "9-2117",
-   "path": "9-2117",
+   "path": "9/9-2117",
    "id": "CRS AB 15.06.2018",
    "eli": null,
    "title": "Reglement über die Einführung des Kindes- und Erwachsenenschutzrechts",
@@ -2501,7 +2501,7 @@
   },
   {
    "slug": "9-2125-pflegekinderreglement",
-   "path": "9-2125-pflegekinderreglement",
+   "path": "9/9-2125-pflegekinderreglement",
    "id": "CRS AB 20.12.2013",
    "eli": null,
    "title": "Reglement über die Aufnahme von Kindern zur Pflege und zur Adoption",
@@ -2522,7 +2522,7 @@
   },
   {
    "slug": "9-2311",
-   "path": "9-2311",
+   "path": "9/9-2311",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Notariat",
@@ -2543,7 +2543,7 @@
   },
   {
    "slug": "9-2313",
-   "path": "9-2313",
+   "path": "9/9-2313",
    "id": null,
    "eli": null,
    "title": "Reglement betreffend die Ausführung der Verordnung über das Notariat",
@@ -2564,7 +2564,7 @@
   },
   {
    "slug": "9-2315",
-   "path": "9-2315",
+   "path": "9/9-2315",
    "id": "CRS AB 12.04.2002",
    "eli": null,
    "title": "Reglement über die Notariatsprüfung",
@@ -2585,7 +2585,7 @@
   },
   {
    "slug": "9-2321-anv",
-   "path": "9-2321-anv",
+   "path": "9/9-2321-anv",
    "id": null,
    "eli": null,
    "title": "Anwaltsverordnung",
@@ -2606,7 +2606,7 @@
   },
   {
    "slug": "9-2325",
-   "path": "9-2325",
+   "path": "9/9-2325",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anwaltsprüfung",
@@ -2627,7 +2627,7 @@
   },
   {
    "slug": "9-3101-kzstv",
-   "path": "9-3101-kzstv",
+   "path": "9/9-3101-kzstv",
    "id": "CRS AB 22.11.2002",
    "eli": null,
    "title": "Kantonale Zivilstandsverordnung",
@@ -2648,7 +2648,7 @@
   },
   {
    "slug": "9-3104",
-   "path": "9-3104",
+   "path": "9/9-3104",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Stiftungsaufsicht",
@@ -2669,7 +2669,7 @@
   },
   {
    "slug": "9-3115",
-   "path": "9-3115",
+   "path": "9/9-3115",
    "id": "CRS AB 01.04.2022",
    "eli": null,
    "title": "Reglement zum über den Vollzug zivilgerichtlicher Anordnungen der elektronischen Überwachung",
@@ -2690,7 +2690,7 @@
   },
   {
    "slug": "9-3408-gbr",
-   "path": "9-3408-gbr",
+   "path": "9/9-3408-gbr",
    "id": "CRS AB 12.11.2004",
    "eli": null,
    "title": "Reglement über das Grundbuch",
@@ -2711,7 +2711,7 @@
   },
   {
    "slug": "9-3431-kantonale-geoinformationsverordnung-kgeoiv",
-   "path": "9-3431-kantonale-geoinformationsverordnung-kgeoiv",
+   "path": "9/9-3431-kantonale-geoinformationsverordnung-kgeoiv",
    "id": "CRS AB 01.06.2012",
    "eli": null,
    "title": "Verordnung über Geoinformation",
@@ -2732,7 +2732,7 @@
   },
   {
    "slug": "9-3432-kantonales-geoinformationsreglement-kgeoir",
-   "path": "9-3432-kantonales-geoinformationsreglement-kgeoir",
+   "path": "9/9-3432-kantonales-geoinformationsreglement-kgeoir",
    "id": null,
    "eli": null,
    "title": "Reglement über Geoinformation",
@@ -2753,7 +2753,7 @@
   },
   {
    "slug": "9-3436",
-   "path": "9-3436",
+   "path": "9/9-3436",
    "id": "CRS AB 17.01.2020",
    "eli": null,
    "title": "Reglement über die Gebühren für die laufende Nachführung der amtlichen Vermessung",
@@ -2774,7 +2774,7 @@
   },
   {
    "slug": "9-3441",
-   "path": "9-3441",
+   "path": "9/9-3441",
    "id": null,
    "eli": null,
    "title": "Reglement über das Verfahren vor der Zivilschätzungskommission",
@@ -2795,7 +2795,7 @@
   },
   {
    "slug": "9-3616",
-   "path": "9-3616",
+   "path": "9/9-3616",
    "id": null,
    "eli": null,
    "title": "Verordnung über die öffentlich-rechtliche Bodenverbesserungsgenossenschaft",
@@ -2816,7 +2816,7 @@
   },
   {
    "slug": "9-4222",
-   "path": "9-4222",
+   "path": "9/9-4222",
    "id": null,
    "eli": null,
    "title": "Reglement zum Miet- und Pachtrecht im Obligationenrecht",
@@ -2837,7 +2837,7 @@
   },
   {
    "slug": "9-4225",
-   "path": "9-4225",
+   "path": "9/9-4225",
    "id": "CRS AB 01.04.2011",
    "eli": null,
    "title": "Reglement über die berufsmässige Vertretung in Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitnehmenden und Arbeitgebenden vor richterlichen Behörden",
@@ -2858,7 +2858,7 @@
   },
   {
    "slug": "9-5121",
-   "path": "9-5121",
+   "path": "9/9-5121",
    "id": "CRS AB 04.01.1985",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -2879,7 +2879,7 @@
   },
   {
    "slug": "9-5125",
-   "path": "9-5125",
+   "path": "9/9-5125",
    "id": "CRS AB 29.03.1985",
    "eli": null,
    "title": "Reglement zum Bundesgesetz über den Erwerb von Grundstücken durch Personen im Ausland",
@@ -2900,7 +2900,7 @@
   },
   {
    "slug": "10-1115-volksschulverordnung",
-   "path": "10-1115-volksschulverordnung",
+   "path": "1/10-1115-volksschulverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Volksschule",
@@ -2921,7 +2921,7 @@
   },
   {
    "slug": "10-1117",
-   "path": "10-1117",
+   "path": "1/10-1117",
    "id": null,
    "eli": null,
    "title": "Reglement über die Einführungsklasse",
@@ -2942,7 +2942,7 @@
   },
   {
    "slug": "10-1135",
-   "path": "10-1135",
+   "path": "1/10-1135",
    "id": null,
    "eli": null,
    "title": "Reglement über die Beurteilung im Kindergarten",
@@ -2963,7 +2963,7 @@
   },
   {
    "slug": "10-1137",
-   "path": "10-1137",
+   "path": "1/10-1137",
    "id": "CRS AB 08.07.2016",
    "eli": null,
    "title": "Reglement über die Beurteilung und die Promotion in der Primarstufe",
@@ -2984,7 +2984,7 @@
   },
   {
    "slug": "10-1139",
-   "path": "10-1139",
+   "path": "1/10-1139",
    "id": "CRS 2026-10",
    "eli": null,
    "title": "Reglement über die Beurteilung und die Promotion auf der Oberstufe",
@@ -3005,7 +3005,7 @@
   },
   {
    "slug": "10-1212",
-   "path": "10-1212",
+   "path": "1/10-1212",
    "id": "CRS AB 26.06.2015",
    "eli": null,
    "title": "Reglement über den beruflichen Auftrag der Lehrpersonen an der Volksschule (Amtsauftrag)",
@@ -3026,7 +3026,7 @@
   },
   {
    "slug": "10-1213-prl",
-   "path": "10-1213-prl",
+   "path": "1/10-1213-prl",
    "id": null,
    "eli": null,
    "title": "Personalreglement für die kantonalen Lehrpersonen",
@@ -3047,7 +3047,7 @@
   },
   {
    "slug": "10-1219-ral",
-   "path": "10-1219-ral",
+   "path": "1/10-1219-ral",
    "id": "CRS AB 02.05.2008",
    "eli": null,
    "title": "Reglement über den beruflichen Auftrag der kantonalen Lehrpersonen",
@@ -3068,7 +3068,7 @@
   },
   {
    "slug": "10-1222-schulische-beitragsverordnung-vbv",
-   "path": "10-1222-schulische-beitragsverordnung-vbv",
+   "path": "1/10-1222-schulische-beitragsverordnung-vbv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Beiträge des Kantons an die Volksschulen",
@@ -3089,7 +3089,7 @@
   },
   {
    "slug": "10-1224-awr",
-   "path": "10-1224-awr",
+   "path": "1/10-1224-awr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Anstellung und Weiterbildung der Lehrpersonen an den Volksschulen",
@@ -3110,7 +3110,7 @@
   },
   {
    "slug": "10-1310",
-   "path": "10-1310",
+   "path": "1/10-1310",
    "id": "CRS AB 16.06.2023",
    "eli": null,
    "title": "Reglement über den Fonds Kantonaler Lehrmittelverlag",
@@ -3131,7 +3131,7 @@
   },
   {
    "slug": "10-1421",
-   "path": "10-1421",
+   "path": "1/10-1421",
    "id": null,
    "eli": null,
    "title": "Reglement über den Schulmedizinischen Dienst",
@@ -3152,7 +3152,7 @@
   },
   {
    "slug": "10-1447",
-   "path": "10-1447",
+   "path": "1/10-1447",
    "id": null,
    "eli": null,
    "title": "Reglement über die Schulleitung",
@@ -3173,7 +3173,7 @@
   },
   {
    "slug": "10-1462-vmv",
-   "path": "10-1462-vmv",
+   "path": "1/10-1462-vmv",
    "id": null,
    "eli": null,
    "title": "Verordnung über den freiwilligen Musikunterricht an der Volksschule",
@@ -3194,7 +3194,7 @@
   },
   {
    "slug": "10-1467",
-   "path": "10-1467",
+   "path": "1/10-1467",
    "id": null,
    "eli": null,
    "title": "Reglement über die Absenzen und Beurlaubungen für Schülerinnen und Schüler",
@@ -3215,7 +3215,7 @@
   },
   {
    "slug": "10-1611",
-   "path": "10-1611",
+   "path": "1/10-1611",
    "id": null,
    "eli": null,
    "title": "Verordnung über das sonderpädagogische Angebot im Kanton Uri",
@@ -3236,7 +3236,7 @@
   },
   {
    "slug": "10-1615",
-   "path": "10-1615",
+   "path": "1/10-1615",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kostenbeteiligung der Erziehungsberechtigten im Bereich des sonderpädagogischen Angebots",
@@ -3257,7 +3257,7 @@
   },
   {
    "slug": "10-1617",
-   "path": "10-1617",
+   "path": "1/10-1617",
    "id": "CRS AB 09.01.2009",
    "eli": null,
    "title": "Reglement über die Entschädigung bei unzumutbarem Schulweg im Rahmen des sonderpädagogischen Angebots",
@@ -3278,7 +3278,7 @@
   },
   {
    "slug": "10-1711-ubertrittsreglement",
-   "path": "10-1711-ubertrittsreglement",
+   "path": "1/10-1711-ubertrittsreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über den Übertritt der Schülerinnen und Schüler in die Oberstufe und in das Gymnasium",
@@ -3299,7 +3299,7 @@
   },
   {
    "slug": "10-2201-stipendienverordnung",
-   "path": "10-2201-stipendienverordnung",
+   "path": "1/10-2201-stipendienverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ausrichtung von Ausbildungsbeiträgen",
@@ -3320,7 +3320,7 @@
   },
   {
    "slug": "10-2205-stipendienreglement",
-   "path": "10-2205-stipendienreglement",
+   "path": "1/10-2205-stipendienreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Ausrichtung von Ausbildungsbeiträgen",
@@ -3341,7 +3341,7 @@
   },
   {
    "slug": "10-2401-mittelschulverordnung",
-   "path": "10-2401-mittelschulverordnung",
+   "path": "1/10-2401-mittelschulverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Kantonale Mittelschule Uri",
@@ -3362,7 +3362,7 @@
   },
   {
    "slug": "10-2406",
-   "path": "10-2406",
+   "path": "1/10-2406",
    "id": "CRS AB 27.03.2015",
    "eli": null,
    "title": "Reglement über die bilinguale Maturität an der Kantonalen Mittelschule Uri",
@@ -3383,7 +3383,7 @@
   },
   {
    "slug": "10-2414-mpr",
-   "path": "10-2414-mpr",
+   "path": "1/10-2414-mpr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Maturitätsprüfungen an der Kantonalen Mittelschule Uri",
@@ -3404,7 +3404,7 @@
   },
   {
    "slug": "10-2416",
-   "path": "10-2416",
+   "path": "1/10-2416",
    "id": "CRS AB 25.05.2018",
    "eli": null,
    "title": "Reglement über die Maturaarbeit an der Kantonalen Mittelschule Uri",
@@ -3425,7 +3425,7 @@
   },
   {
    "slug": "10-2418-promotionsreglement-promr",
-   "path": "10-2418-promotionsreglement-promr",
+   "path": "1/10-2418-promotionsreglement-promr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Promotion an der Kantonalen Mittelschule Uri",
@@ -3446,7 +3446,7 @@
   },
   {
    "slug": "10-2420",
-   "path": "10-2420",
+   "path": "1/10-2420",
    "id": "CRS AB 04.05.2012",
    "eli": null,
    "title": "Reglement über die Aufnahme in das Gymnasium an der Kantonalen Mittelschule Uri",
@@ -3467,7 +3467,7 @@
   },
   {
    "slug": "10-2425-fms-aufnahmereglement",
-   "path": "10-2425-fms-aufnahmereglement",
+   "path": "1/10-2425-fms-aufnahmereglement",
    "id": "CRS AB 21.04.2006",
    "eli": null,
    "title": "Reglement über die Aufnahme in die Fachmittelschule",
@@ -3488,7 +3488,7 @@
   },
   {
    "slug": "10-2427-fmp-abschlussprufungsreglement",
-   "path": "10-2427-fmp-abschlussprufungsreglement",
+   "path": "1/10-2427-fmp-abschlussprufungsreglement",
    "id": "CRS AB 19.12.2008",
    "eli": null,
    "title": "Reglement über die Abschlussprüfungen der Fachmaturität Pädagogik",
@@ -3509,7 +3509,7 @@
   },
   {
    "slug": "10-2923",
-   "path": "10-2923",
+   "path": "1/10-2923",
    "id": "CRS AB 25.11.2022",
    "eli": null,
    "title": "Verordnung über die Führung des Urner Forschungsinstituts Kulturen der Alpen als Hochschule",
@@ -3530,7 +3530,7 @@
   },
   {
    "slug": "10-2935",
-   "path": "10-2935",
+   "path": "1/10-2935",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Anerkennung privater universitärer Hochschulen",
@@ -3551,7 +3551,7 @@
   },
   {
    "slug": "10-4111-sportverordnung",
-   "path": "10-4111-sportverordnung",
+   "path": "1/10-4111-sportverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Förderung des Sports",
@@ -3572,7 +3572,7 @@
   },
   {
    "slug": "10-4113-sportreglement",
-   "path": "10-4113-sportreglement",
+   "path": "1/10-4113-sportreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Förderung des Sports",
@@ -3593,7 +3593,7 @@
   },
   {
    "slug": "10-5105-blnv",
-   "path": "10-5105-blnv",
+   "path": "1/10-5105-blnv",
    "id": null,
    "eli": null,
    "title": "Verordnung über Beiträge für den landwirtschaftlichen Naturschutz",
@@ -3614,7 +3614,7 @@
   },
   {
    "slug": "10-5106-blnr",
-   "path": "10-5106-blnr",
+   "path": "1/10-5106-blnr",
    "id": "CRS AB 04.09.2015",
    "eli": null,
    "title": "Reglement zur Verordnung über Beiträge für den landwirtschaftlichen Naturschutz",
@@ -3635,7 +3635,7 @@
   },
   {
    "slug": "10-5110",
-   "path": "10-5110",
+   "path": "1/10-5110",
    "id": "CRS AB 22.09.2000",
    "eli": null,
    "title": "Reglement über den Schutz des Südufers des Urnersees",
@@ -3656,7 +3656,7 @@
   },
   {
    "slug": "10-5111",
-   "path": "10-5111",
+   "path": "1/10-5111",
    "id": null,
    "eli": null,
    "title": "Reglement über den Schutz der Region Maderanertal und Fellital",
@@ -3677,7 +3677,7 @@
   },
   {
    "slug": "10-5112",
-   "path": "10-5112",
+   "path": "1/10-5112",
    "id": "CRS AB 27.05.1988",
    "eli": null,
    "title": "Reglement über den Schutz von Hoch- und Flachmooren und von Quellen auf dem Urnerboden",
@@ -3698,7 +3698,7 @@
   },
   {
    "slug": "10-5113",
-   "path": "10-5113",
+   "path": "1/10-5113",
    "id": "CRS AB 28.01.2000",
    "eli": null,
    "title": "Reglement über den Schutz der Flach- und Übergangsmoore «Brunnen» und «Fliesmatt» inkl. Moorlehrpfad in der Gemeinde Andermatt",
@@ -3719,7 +3719,7 @@
   },
   {
    "slug": "10-5114",
-   "path": "10-5114",
+   "path": "1/10-5114",
    "id": "CRS AB 05.10.2018",
    "eli": null,
    "title": "Reglement über den Schutz der Moore und Trockenwiesen auf Gitschenen in der Gemeinde Isenthal",
@@ -3740,7 +3740,7 @@
   },
   {
    "slug": "10-5115",
-   "path": "10-5115",
+   "path": "1/10-5115",
    "id": "CRS AB 08.07.2011",
    "eli": null,
    "title": "Reglement über den Schutz des Gebiets Wilerschachen («Polenschachen») in der Gemeinde Erstfeld",
@@ -3761,7 +3761,7 @@
   },
   {
    "slug": "10-5116",
-   "path": "10-5116",
+   "path": "1/10-5116",
    "id": "CRS AB 23.12.2011",
    "eli": null,
    "title": "Reglement über den Schutz renaturierter Bäche in der unteren Urner Reussebene",
@@ -3782,7 +3782,7 @@
   },
   {
    "slug": "10-5117",
-   "path": "10-5117",
+   "path": "1/10-5117",
    "id": "CRS AB 23.12.2011",
    "eli": null,
    "title": "Reglement über das Naturschutzgebiet Bäz in Andermatt",
@@ -3803,7 +3803,7 @@
   },
   {
    "slug": "10-5118",
-   "path": "10-5118",
+   "path": "1/10-5118",
    "id": "CRS AB 15.01.2016",
    "eli": null,
    "title": "Reglement über den Schutz der Gewässer im Gebiet Uri Mitte zwischen Silenen und Göschenen",
@@ -3824,7 +3824,7 @@
   },
   {
    "slug": "10-5119",
-   "path": "10-5119",
+   "path": "1/10-5119",
    "id": "CRS AB 05.09.2014",
    "eli": null,
    "title": "Reglement über den Schutz der Gewässer im Urserntal",
@@ -3845,7 +3845,7 @@
   },
   {
    "slug": "10-5122",
-   "path": "10-5122",
+   "path": "1/10-5122",
    "id": "CRS AB 18.09.2020",
    "eli": null,
    "title": "Reglement über den Schutz der Gewässer im Gebiet Uri Nord zwischen dem Urnersee und Erstfeld",
@@ -3866,7 +3866,7 @@
   },
   {
    "slug": "10-5126",
-   "path": "10-5126",
+   "path": "1/10-5126",
    "id": "CRS AB 27.09.2024",
    "eli": null,
    "title": "Reglement über den Schutz der Aue Widen und weiterer Lebensräume entlang der Furkareuss zwischen Realp und Hospental",
@@ -3887,7 +3887,7 @@
   },
   {
    "slug": "10-5127",
-   "path": "10-5127",
+   "path": "1/10-5127",
    "id": "CRS AB 28.04.2023",
    "eli": null,
    "title": "Reglement über den Schutz der Aue Rüti am Vorderschächen in der Gemeinde Unterschächen",
@@ -3908,7 +3908,7 @@
   },
   {
    "slug": "10-5131",
-   "path": "10-5131",
+   "path": "1/10-5131",
    "id": null,
    "eli": null,
    "title": "Reglement über den Schutz wildwachsender Pilze",
@@ -3929,7 +3929,7 @@
   },
   {
    "slug": "10-5132",
-   "path": "10-5132",
+   "path": "1/10-5132",
    "id": "CRS AB 19.12.2025",
    "eli": null,
    "title": "Reglement über den Schutz der Landschaft Unteralptal in der Gemeinde Andermatt",
@@ -3950,7 +3950,7 @@
   },
   {
    "slug": "10-5133",
-   "path": "10-5133",
+   "path": "1/10-5133",
    "id": "CRS AB 19.12.2025",
    "eli": null,
    "title": "Reglement über den Schutz der Flachmoore auf dem Oberalppass in der Gemeinde Andermatt",
@@ -3971,7 +3971,7 @@
   },
   {
    "slug": "10-5134",
-   "path": "10-5134",
+   "path": "1/10-5134",
    "id": "CRS AB 27.09.2024",
    "eli": null,
    "title": "Reglement über den Schutz des Amphibienlaichgebiets Bodenwald in der Gemeinde Attinghausen",
@@ -3992,7 +3992,7 @@
   },
   {
    "slug": "10-5135",
-   "path": "10-5135",
+   "path": "1/10-5135",
    "id": "CRS AB 21.06.2024",
    "eli": null,
    "title": "Reglement über den Schutz des BLN-Objekts Scheidnössli und angrenzender Lebensräume in der Gemeinde Erstfeld",
@@ -4013,7 +4013,7 @@
   },
   {
    "slug": "10-6115",
-   "path": "10-6115",
+   "path": "1/10-6115",
    "id": "CRS AB 14.04.2000",
    "eli": null,
    "title": "Verordnung über die Unterstützung der Kantonsbibliothek Uri",
@@ -4034,7 +4034,7 @@
   },
   {
    "slug": "10-6212",
-   "path": "10-6212",
+   "path": "1/10-6212",
    "id": "CRS AB 14.06.2002",
    "eli": null,
    "title": "Archivreglement",
@@ -4055,7 +4055,7 @@
   },
   {
    "slug": "10-6240",
-   "path": "10-6240",
+   "path": "1/10-6240",
    "id": null,
    "eli": null,
    "title": "Reglement über die Umsetzung des Covid-19-Gesetzes im Kulturbereich und der Covid-19-Kulturverordnung im Kanton Uri",
@@ -4076,7 +4076,7 @@
   },
   {
    "slug": "10-8211",
-   "path": "10-8211",
+   "path": "1/10-8211",
    "id": "CRS AB 08.03.2024",
    "eli": null,
    "title": "Verordnung über die Förderung von Kunst und Bau",
@@ -4097,7 +4097,7 @@
   },
   {
    "slug": "20-1101",
-   "path": "20-1101",
+   "path": "2/20-1101",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Errichtung eines kantonalen Einigungsamtes",
@@ -4118,7 +4118,7 @@
   },
   {
    "slug": "20-1111-kav",
-   "path": "20-1111-kav",
+   "path": "2/20-1111-kav",
    "id": "CRS AB 05.10.2001",
    "eli": null,
    "title": "Kantonale Arbeitsverordnung",
@@ -4139,7 +4139,7 @@
   },
   {
    "slug": "20-1311",
-   "path": "20-1311",
+   "path": "2/20-1311",
    "id": null,
    "eli": null,
    "title": "Reglement über den Normalarbeitsvertrag für hauswirtschaftliche Arbeitnehmer",
@@ -4160,7 +4160,7 @@
   },
   {
    "slug": "20-1321",
-   "path": "20-1321",
+   "path": "2/20-1321",
    "id": null,
    "eli": null,
    "title": "Reglement über den Normalarbeitsvertrag für landwirtschaftliche Arbeitnehmer",
@@ -4181,7 +4181,7 @@
   },
   {
    "slug": "20-1515",
-   "path": "20-1515",
+   "path": "2/20-1515",
    "id": "CRS AB 11.03.2005",
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die minimalen Arbeits- und Lohnbedingungen für in die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen (Entsendegesetz, EntsG)",
@@ -4202,7 +4202,7 @@
   },
   {
    "slug": "20-2202",
-   "path": "20-2202",
+   "path": "2/20-2202",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Krankenversicherung",
@@ -4223,7 +4223,7 @@
   },
   {
    "slug": "20-2204-zulassungsreglement",
-   "path": "20-2204-zulassungsreglement",
+   "path": "2/20-2204-zulassungsreglement",
    "id": "CRS AB 06.10.2023",
    "eli": null,
    "title": "Reglement über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung",
@@ -4244,7 +4244,7 @@
   },
   {
    "slug": "20-2210-pramienverbilligungsfonds",
-   "path": "20-2210-pramienverbilligungsfonds",
+   "path": "2/20-2210-pramienverbilligungsfonds",
    "id": "CRS AB 08.01.2021",
    "eli": null,
    "title": "Reglement über den Fonds Prämienverbilligung für die Krankenpflege-Grundversicherung",
@@ -4265,7 +4265,7 @@
   },
   {
    "slug": "20-2211",
-   "path": "20-2211",
+   "path": "2/20-2211",
    "id": null,
    "eli": null,
    "title": "Reglement über die Nichtbezahlung von Prämien und Kostenbeteiligungen für die Krankenpflege-Grundversicherung",
@@ -4286,7 +4286,7 @@
   },
   {
    "slug": "20-2213-pramienverbilligungsreglement-pvr",
-   "path": "20-2213-pramienverbilligungsreglement-pvr",
+   "path": "2/20-2213-pramienverbilligungsreglement-pvr",
    "id": "CRS AB 04.10.2024",
    "eli": null,
    "title": "Reglement über die Prämienverbilligung für die Krankenpflege-Grundversicherung",
@@ -4307,7 +4307,7 @@
   },
   {
    "slug": "20-2215",
-   "path": "20-2215",
+   "path": "2/20-2215",
    "id": "CRS AB 28.09.1983",
    "eli": null,
    "title": "Verordnung über die Einführung der Bundesgesetzgebung über die Unfallversicherung",
@@ -4328,7 +4328,7 @@
   },
   {
    "slug": "20-2216",
-   "path": "20-2216",
+   "path": "2/20-2216",
    "id": "CRS AB 28.09.1993",
    "eli": null,
    "title": "Reglement über die Einführung der Bundesgesetzgebung über die Unfallversicherung",
@@ -4349,7 +4349,7 @@
   },
   {
    "slug": "20-2221",
-   "path": "20-2221",
+   "path": "2/20-2221",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Rechtspflege in der Unfallversicherung",
@@ -4370,7 +4370,7 @@
   },
   {
    "slug": "20-2235",
-   "path": "20-2235",
+   "path": "2/20-2235",
    "id": "CRS AB 02.07.2010",
    "eli": null,
    "title": "Verordnung über die Akut- und Übergangspflege",
@@ -4391,7 +4391,7 @@
   },
   {
    "slug": "20-2237",
-   "path": "20-2237",
+   "path": "2/20-2237",
    "id": "CRS AB 03.05.2024",
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -4412,7 +4412,7 @@
   },
   {
    "slug": "20-2239",
-   "path": "20-2239",
+   "path": "2/20-2239",
    "id": "CRS AB 21.06.2024",
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege",
@@ -4433,7 +4433,7 @@
   },
   {
    "slug": "20-2311-arbeitsmassnahmeverordnung-amv",
-   "path": "20-2311-arbeitsmassnahmeverordnung-amv",
+   "path": "2/20-2311-arbeitsmassnahmeverordnung-amv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Arbeitsvermittlung, die Arbeitsbeschaffung und die Arbeitslosenversicherung",
@@ -4454,7 +4454,7 @@
   },
   {
    "slug": "20-2313-arbeitsmassnahmereglement-amr",
-   "path": "20-2313-arbeitsmassnahmereglement-amr",
+   "path": "2/20-2313-arbeitsmassnahmereglement-amr",
    "id": null,
    "eli": null,
    "title": "Reglement über die ergänzenden kantonalen Massnahmen zur beruflichen Wiedereingliederung",
@@ -4475,7 +4475,7 @@
   },
   {
    "slug": "20-2315",
-   "path": "20-2315",
+   "path": "2/20-2315",
    "id": "CRS AB 23.10.1983",
    "eli": null,
    "title": "Reglement für die kantonale Arbeitslosenkasse Uri",
@@ -4496,7 +4496,7 @@
   },
   {
    "slug": "20-2332",
-   "path": "20-2332",
+   "path": "2/20-2332",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Patientenbeteiligung in der Langzeitpflege",
@@ -4517,7 +4517,7 @@
   },
   {
    "slug": "20-2411",
-   "path": "20-2411",
+   "path": "2/20-2411",
    "id": "CRS AB 13.04.2012",
    "eli": null,
    "title": "Verordnung über die Sozialversicherungsstelle Uri",
@@ -4538,7 +4538,7 @@
   },
   {
    "slug": "20-2413",
-   "path": "20-2413",
+   "path": "2/20-2413",
    "id": null,
    "eli": null,
    "title": "Reglement der kantonalen Rekurskommission für die Alters- und Hinterlassenenversicherung",
@@ -4559,7 +4559,7 @@
   },
   {
    "slug": "20-2425",
-   "path": "20-2425",
+   "path": "2/20-2425",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ergänzungsleistungen zur AHV/IV",
@@ -4580,7 +4580,7 @@
   },
   {
    "slug": "20-2435",
-   "path": "20-2435",
+   "path": "2/20-2435",
    "id": "CRS AB 20.12.2019",
    "eli": null,
    "title": "Reglement über die Vergütung von Krankheits- und Behinderungskosten bei Ergänzungsleistungen",
@@ -4601,7 +4601,7 @@
   },
   {
    "slug": "20-2513-fzr",
-   "path": "20-2513-fzr",
+   "path": "2/20-2513-fzr",
    "id": null,
    "eli": null,
    "title": "Reglement zum Gesetz über die Familienzulagen",
@@ -4622,7 +4622,7 @@
   },
   {
    "slug": "20-2521",
-   "path": "20-2521",
+   "path": "2/20-2521",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Familienzulagen in der Landwirtschaft",
@@ -4643,7 +4643,7 @@
   },
   {
    "slug": "20-2611",
-   "path": "20-2611",
+   "path": "2/20-2611",
    "id": null,
    "eli": null,
    "title": "Kantonale Vollziehungsverordnung zum Bundesgesetz über die Erwerbsausfallentschädigungen an Wehrpflichtige",
@@ -4664,7 +4664,7 @@
   },
   {
    "slug": "20-2715",
-   "path": "20-2715",
+   "path": "2/20-2715",
    "id": "CRS AB 16.12.2005",
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenversicherung",
@@ -4685,7 +4685,7 @@
   },
   {
    "slug": "20-3223-ksuv",
-   "path": "20-3223-ksuv",
+   "path": "2/20-3223-ksuv",
    "id": "CRS AB 10.02.2017",
    "eli": null,
    "title": "Verordnung über das Kantonsspital Uri",
@@ -4706,7 +4706,7 @@
   },
   {
    "slug": "20-3311",
-   "path": "20-3311",
+   "path": "2/20-3311",
    "id": null,
    "eli": null,
    "title": "Kantonale Vollziehungsverordnung zum Bundesgesetz vom 19. März 1965 über Massnahmen zur Förderung des Wohnungsbaues",
@@ -4727,7 +4727,7 @@
   },
   {
    "slug": "20-3321",
-   "path": "20-3321",
+   "path": "2/20-3321",
    "id": "CRS AB 05.10.2007",
    "eli": null,
    "title": "Verordnung über die Verbesserung der Wohnverhältnisse in Berggebieten",
@@ -4748,7 +4748,7 @@
   },
   {
    "slug": "20-3325-rvw",
-   "path": "20-3325-rvw",
+   "path": "2/20-3325-rvw",
    "id": "CRS AB 21.12.2007",
    "eli": null,
    "title": "Reglement über die Verbesserung der Wohnverhältnisse in Berggebieten",
@@ -4769,7 +4769,7 @@
   },
   {
    "slug": "20-3331",
-   "path": "20-3331",
+   "path": "2/20-3331",
    "id": "CRS AB 26.11.1993",
    "eli": null,
    "title": "Verordnung über die Wohnbau- und Eigentumsförderung",
@@ -4790,7 +4790,7 @@
   },
   {
    "slug": "20-3425-bsr",
-   "path": "20-3425-bsr",
+   "path": "2/20-3425-bsr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Baubeiträge nach dem Sozialhilfegesetz",
@@ -4811,7 +4811,7 @@
   },
   {
    "slug": "20-3447",
-   "path": "20-3447",
+   "path": "2/20-3447",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Institutionen der Behindertenhilfe",
@@ -4832,7 +4832,7 @@
   },
   {
    "slug": "20-3449",
-   "path": "20-3449",
+   "path": "2/20-3449",
    "id": "CRS AB 01.06.2018",
    "eli": null,
    "title": "Verordnung über Betreuungseinrichtungen",
@@ -4853,7 +4853,7 @@
   },
   {
    "slug": "20-3455",
-   "path": "20-3455",
+   "path": "2/20-3455",
    "id": "CRS AB 22.12.1989",
    "eli": null,
    "title": "Reglement über die Schwangerschafts-, Ehe- und Familienberatungsstellen",
@@ -4874,7 +4874,7 @@
   },
   {
    "slug": "20-3456-ohr",
-   "path": "20-3456-ohr",
+   "path": "2/20-3456-ohr",
    "id": "CRS AB 30.05.2003",
    "eli": null,
    "title": "Opferhilfereglement",
@@ -4895,7 +4895,7 @@
   },
   {
    "slug": "30-2115-heilmittelreglement",
-   "path": "30-2115-heilmittelreglement",
+   "path": "3/30-2115-heilmittelreglement",
    "id": "CRS AB 25.02.2022",
    "eli": null,
    "title": "Reglement über den Vollzug des Heilmittelgesetzes",
@@ -4916,7 +4916,7 @@
   },
   {
    "slug": "30-2117",
-   "path": "30-2117",
+   "path": "3/30-2117",
    "id": null,
    "eli": null,
    "title": "Reglement über die Berufe und Organisationen im Gesundheitswesen",
@@ -4937,7 +4937,7 @@
   },
   {
    "slug": "30-2122",
-   "path": "30-2122",
+   "path": "3/30-2122",
    "id": "CRS AB 03.07.2009",
    "eli": null,
    "title": "Reglement über die amtlichen Medizinalpersonen",
@@ -4958,7 +4958,7 @@
   },
   {
    "slug": "30-2135",
-   "path": "30-2135",
+   "path": "3/30-2135",
    "id": "CRS AB 24.11.2017",
    "eli": null,
    "title": "Verordnung über die Bereitschaftsentschädigung für Hebammen",
@@ -4979,7 +4979,7 @@
   },
   {
    "slug": "30-2145",
-   "path": "30-2145",
+   "path": "3/30-2145",
    "id": "CRS AB 09.04.2010",
    "eli": null,
    "title": "Reglement zum Schutz vor Passivrauchen",
@@ -5000,7 +5000,7 @@
   },
   {
    "slug": "30-2215-epidemienreglement",
-   "path": "30-2215-epidemienreglement",
+   "path": "3/30-2215-epidemienreglement",
    "id": "CRS AB 28.08.2020",
    "eli": null,
    "title": "Reglement über den Vollzug der eidgenössischen Epidemiengesetzgebung",
@@ -5021,7 +5021,7 @@
   },
   {
    "slug": "30-2311-klmv",
-   "path": "30-2311-klmv",
+   "path": "3/30-2311-klmv",
    "id": "CRS AB 26.11.2010",
    "eli": null,
    "title": "Kantonale Lebensmittelverordnung",
@@ -5042,7 +5042,7 @@
   },
   {
    "slug": "30-2325",
-   "path": "30-2325",
+   "path": "3/30-2325",
    "id": "CRS AB 29.04.1994",
    "eli": null,
    "title": "Reglement über die Gebühren der Fleischschauer",
@@ -5063,7 +5063,7 @@
   },
   {
    "slug": "30-3115",
-   "path": "30-3115",
+   "path": "3/30-3115",
    "id": "CRS AB 21.03.1997",
    "eli": null,
    "title": "Reglement zum Gesetz über den Feuerschutz",
@@ -5084,7 +5084,7 @@
   },
   {
    "slug": "30-3117-stutzpunktfeuerwehrreglement-sfwr",
-   "path": "30-3117-stutzpunktfeuerwehrreglement-sfwr",
+   "path": "3/30-3117-stutzpunktfeuerwehrreglement-sfwr",
    "id": "CRS AB 24.12.2009",
    "eli": null,
    "title": "Reglement über die Stützpunktfeuerwehren",
@@ -5105,7 +5105,7 @@
   },
   {
    "slug": "30-3312",
-   "path": "30-3312",
+   "path": "3/30-3312",
    "id": "CRS AB 19.11.1989",
    "eli": null,
    "title": "Verordnung über die Beitragspflicht sowie die Verwendung der Löschsteuer und freiwilligen Beiträge der im Kanton Uri arbeitenden Feuerversicherungs-Gesellschaften",
@@ -5126,7 +5126,7 @@
   },
   {
    "slug": "30-3313-ffr",
-   "path": "30-3313-ffr",
+   "path": "3/30-3313-ffr",
    "id": null,
    "eli": null,
    "title": "Reglement über den kantonalen Feuerlöschfonds",
@@ -5147,7 +5147,7 @@
   },
   {
    "slug": "30-4111",
-   "path": "30-4111",
+   "path": "3/30-4111",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über explosionsgefährliche Stoffe",
@@ -5168,7 +5168,7 @@
   },
   {
    "slug": "30-4321",
-   "path": "30-4321",
+   "path": "3/30-4321",
    "id": null,
    "eli": null,
    "title": "Kantonale Vollziehungsverordnung zum Bundesgesetz über die Sicherheit von technischen Einrichtungen und Geräten",
@@ -5189,7 +5189,7 @@
   },
   {
    "slug": "30-4415",
-   "path": "30-4415",
+   "path": "3/30-4415",
    "id": "CRS AB 02.07.1999",
    "eli": null,
    "title": "Reglement zur Bundesgesetzgebung über Waffen, Waffenzubehör und Munition",
@@ -5210,7 +5210,7 @@
   },
   {
    "slug": "40-1115-rpbg",
-   "path": "40-1115-rpbg",
+   "path": "4/40-1115-rpbg",
    "id": null,
    "eli": null,
    "title": "Reglement zum Planungs- und Baugesetz",
@@ -5231,7 +5231,7 @@
   },
   {
    "slug": "40-1227",
-   "path": "40-1227",
+   "path": "4/40-1227",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kommission für das Reussdelta",
@@ -5252,7 +5252,7 @@
   },
   {
    "slug": "40-1405",
-   "path": "40-1405",
+   "path": "4/40-1405",
    "id": null,
    "eli": null,
    "title": "Reglement über die Bemessung der Kantonshilfe bei Elementarschäden",
@@ -5273,7 +5273,7 @@
   },
   {
    "slug": "40-2111-kwv",
-   "path": "40-2111-kwv",
+   "path": "4/40-2111-kwv",
    "id": null,
    "eli": null,
    "title": "Kantonale Waldverordnung",
@@ -5294,7 +5294,7 @@
   },
   {
    "slug": "40-2115",
-   "path": "40-2115",
+   "path": "4/40-2115",
    "id": null,
    "eli": null,
    "title": "Kantonales Waldreglement",
@@ -5315,7 +5315,7 @@
   },
   {
    "slug": "40-2211",
-   "path": "40-2211",
+   "path": "4/40-2211",
    "id": "CRS AB 21.04.1932",
    "eli": null,
    "title": "Verordnung über das Beerensammeln",
@@ -5336,7 +5336,7 @@
   },
   {
    "slug": "40-3111-jagdverordnung-kjsv",
-   "path": "40-3111-jagdverordnung-kjsv",
+   "path": "4/40-3111-jagdverordnung-kjsv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel",
@@ -5357,7 +5357,7 @@
   },
   {
    "slug": "40-3121-jagdbetriebsvorschriften",
-   "path": "40-3121-jagdbetriebsvorschriften",
+   "path": "4/40-3121-jagdbetriebsvorschriften",
    "id": null,
    "eli": null,
    "title": "Reglement über die Ausübung der Jagd",
@@ -5378,7 +5378,7 @@
   },
   {
    "slug": "40-3152",
-   "path": "40-3152",
+   "path": "4/40-3152",
    "id": null,
    "eli": null,
    "title": "Reglement über den Jagdlehrgang und die Jägerprüfung",
@@ -5399,7 +5399,7 @@
   },
   {
    "slug": "40-3154",
-   "path": "40-3154",
+   "path": "4/40-3154",
    "id": null,
    "eli": null,
    "title": "Reglement über die Kontrolle und das Einschiessen von Jagdwaffen",
@@ -5420,7 +5420,7 @@
   },
   {
    "slug": "40-3156-hegereglement",
-   "path": "40-3156-hegereglement",
+   "path": "4/40-3156-hegereglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Hege",
@@ -5441,7 +5441,7 @@
   },
   {
    "slug": "40-3161",
-   "path": "40-3161",
+   "path": "4/40-3161",
    "id": null,
    "eli": null,
    "title": "Wildschadenreglement",
@@ -5462,7 +5462,7 @@
   },
   {
    "slug": "40-3211",
-   "path": "40-3211",
+   "path": "4/40-3211",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Fischerei",
@@ -5483,7 +5483,7 @@
   },
   {
    "slug": "40-3215",
-   "path": "40-3215",
+   "path": "4/40-3215",
    "id": null,
    "eli": null,
    "title": "Fischereireglement",
@@ -5504,7 +5504,7 @@
   },
   {
    "slug": "40-3217",
-   "path": "40-3217",
+   "path": "4/40-3217",
    "id": "CRS AB 18.03.2022",
    "eli": null,
    "title": "Reglement über den Fischereifonds",
@@ -5525,7 +5525,7 @@
   },
   {
    "slug": "40-4105-gnv",
-   "path": "40-4105-gnv",
+   "path": "4/40-4105-gnv",
    "id": null,
    "eli": null,
    "title": "Gewässernutzungsverordnung",
@@ -5546,7 +5546,7 @@
   },
   {
    "slug": "40-4111",
-   "path": "40-4111",
+   "path": "4/40-4111",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Ausbeutung öffentlicher Gewässer",
@@ -5567,7 +5567,7 @@
   },
   {
    "slug": "40-4325-schadenwehrverordnung",
-   "path": "40-4325-schadenwehrverordnung",
+   "path": "4/40-4325-schadenwehrverordnung",
    "id": "CRS AB 10.02.2017",
    "eli": null,
    "title": "Verordnung über die Schadenwehr",
@@ -5588,7 +5588,7 @@
   },
   {
    "slug": "40-4328-schadenwehrreglement",
-   "path": "40-4328-schadenwehrreglement",
+   "path": "4/40-4328-schadenwehrreglement",
    "id": "CRS AB 30.06.2017",
    "eli": null,
    "title": "Reglement über die Entschädigung der Schadenwehr",
@@ -5609,7 +5609,7 @@
   },
   {
    "slug": "40-4335-snr",
-   "path": "40-4335-snr",
+   "path": "4/40-4335-snr",
    "id": "CRS AB 06.09.2024",
    "eli": null,
    "title": "Reglement über den Fonds Schadenwehr Nationalstrassen",
@@ -5630,7 +5630,7 @@
   },
   {
    "slug": "40-6111-vsg",
-   "path": "40-6111-vsg",
+   "path": "4/40-6111-vsg",
    "id": "CRS AB 10.10.2008",
    "eli": null,
    "title": "Verordnung zum Stromversorgungsgesetz",
@@ -5651,7 +5651,7 @@
   },
   {
    "slug": "40-7015-kuv",
-   "path": "40-7015-kuv",
+   "path": "4/40-7015-kuv",
    "id": null,
    "eli": null,
    "title": "Kantonale Umweltverordnung",
@@ -5672,7 +5672,7 @@
   },
   {
    "slug": "40-7017-uvpr",
-   "path": "40-7017-uvpr",
+   "path": "4/40-7017-uvpr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Umweltverträglichkeitsprüfung",
@@ -5693,7 +5693,7 @@
   },
   {
    "slug": "40-7025-rgwp",
-   "path": "40-7025-rgwp",
+   "path": "4/40-7025-rgwp",
    "id": "CRS AB 12.09.2025",
    "eli": null,
    "title": "Reglement über die Generelle Wasserversorgungsplanung",
@@ -5714,7 +5714,7 @@
   },
   {
    "slug": "40-7040",
-   "path": "40-7040",
+   "path": "4/40-7040",
    "id": "CRS AB 13.03.2015",
    "eli": null,
    "title": "Reglement über die Aufgaben und Zuständigkeiten in der Chemikaliengesetzgebung",
@@ -5735,7 +5735,7 @@
   },
   {
    "slug": "40-7110",
-   "path": "40-7110",
+   "path": "4/40-7110",
    "id": "CRS AB 03.10.2014",
    "eli": null,
    "title": "Reglement zur Partikelfilterpflicht für stationäre, dieselbetriebene Maschinen, Geräte und Motoren",
@@ -5756,7 +5756,7 @@
   },
   {
    "slug": "40-7115-smog-reglement",
-   "path": "40-7115-smog-reglement",
+   "path": "4/40-7115-smog-reglement",
    "id": null,
    "eli": null,
    "title": "Reglement über zeitlich begrenzte Sofortmassnahmen bei gesundheitsgefährdenden Luftbelastungen",
@@ -5777,7 +5777,7 @@
   },
   {
    "slug": "40-7213-env",
-   "path": "40-7213-env",
+   "path": "4/40-7213-env",
    "id": "CRS 2026-17",
    "eli": null,
    "title": "Energieverordnung",
@@ -5798,7 +5798,7 @@
   },
   {
    "slug": "40-7215-enr",
-   "path": "40-7215-enr",
+   "path": "4/40-7215-enr",
    "id": null,
    "eli": null,
    "title": "Energiereglement",
@@ -5819,7 +5819,7 @@
   },
   {
    "slug": "40-7219",
-   "path": "40-7219",
+   "path": "4/40-7219",
    "id": "CRS AB 26.10.2018",
    "eli": null,
    "title": "Reglement über den Fonds Förderprogramm Energie Uri",
@@ -5840,7 +5840,7 @@
   },
   {
    "slug": "50-1113-strr",
-   "path": "50-1113-strr",
+   "path": "5/50-1113-strr",
    "id": "CRS AB 06.12.2013",
    "eli": null,
    "title": "Strassenreglement",
@@ -5861,7 +5861,7 @@
   },
   {
    "slug": "50-1133",
-   "path": "50-1133",
+   "path": "5/50-1133",
    "id": "CRS, Beschluss vom 1962-05-14",
    "eli": null,
    "title": "Reglement über das Verfahren zum freihändigen Landerwerb für den Nationalstrassenbau",
@@ -5882,7 +5882,7 @@
   },
   {
    "slug": "50-1135",
-   "path": "50-1135",
+   "path": "5/50-1135",
    "id": null,
    "eli": null,
    "title": "Reglement über das Amt für Betrieb Nationalstrassen",
@@ -5903,7 +5903,7 @@
   },
   {
    "slug": "50-1138-rbs",
-   "path": "50-1138-rbs",
+   "path": "5/50-1138-rbs",
    "id": "CRS AB 24.10.2008",
    "eli": null,
    "title": "Reglement über den Betrieb des Schwerverkehrszentrums",
@@ -5924,7 +5924,7 @@
   },
   {
    "slug": "50-1165",
-   "path": "50-1165",
+   "path": "5/50-1165",
    "id": "CRS AB 31.10.2019",
    "eli": null,
    "title": "Reglement über den Fonds «Weg der Schweiz»",
@@ -5945,7 +5945,7 @@
   },
   {
    "slug": "50-1311",
-   "path": "50-1311",
+   "path": "5/50-1311",
    "id": "CRS AB 27.03.2015",
    "eli": null,
    "title": "Verordnung über den Strassenverkehr",
@@ -5966,7 +5966,7 @@
   },
   {
    "slug": "50-1315",
-   "path": "50-1315",
+   "path": "5/50-1315",
    "id": "CRS AB 09.07.1999",
    "eli": null,
    "title": "Reglement über die kantonale Bewilligung nach der Personenbeförderungskonzession des Bundes",
@@ -5987,7 +5987,7 @@
   },
   {
    "slug": "50-1413",
-   "path": "50-1413",
+   "path": "5/50-1413",
    "id": "CRS AB 13.06.1997",
    "eli": null,
    "title": "Verordnung über die Strassenverkehrssteuern",
@@ -6008,7 +6008,7 @@
   },
   {
    "slug": "50-1421-perimeterordnung",
-   "path": "50-1421-perimeterordnung",
+   "path": "5/50-1421-perimeterordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Erhebung von Perimeterbeiträgen an Strassen",
@@ -6029,7 +6029,7 @@
   },
   {
    "slug": "50-2111-binnenschifffahrtsverordnung-kbsv",
-   "path": "50-2111-binnenschifffahrtsverordnung-kbsv",
+   "path": "5/50-2111-binnenschifffahrtsverordnung-kbsv",
    "id": null,
    "eli": null,
    "title": "Kantonale Vollziehungsverordnung zum Bundesgesetz über die Binnenschifffahrt",
@@ -6050,7 +6050,7 @@
   },
   {
    "slug": "50-2115",
-   "path": "50-2115",
+   "path": "5/50-2115",
    "id": null,
    "eli": null,
    "title": "Reglement über die Beschränkung der Schifffahrt und des Surfersports",
@@ -6071,7 +6071,7 @@
   },
   {
    "slug": "50-2117-einwasserungsreglement-ewr",
-   "path": "50-2117-einwasserungsreglement-ewr",
+   "path": "5/50-2117-einwasserungsreglement-ewr",
    "id": "CRS AB 12.07.2024",
    "eli": null,
    "title": "Reglement über die Einwasserung von Schiffen",
@@ -6092,7 +6092,7 @@
   },
   {
    "slug": "50-3215-seilbahnreglement",
-   "path": "50-3215-seilbahnreglement",
+   "path": "5/50-3215-seilbahnreglement",
    "id": null,
    "eli": null,
    "title": "Reglement über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über die Skilifte",
@@ -6113,7 +6113,7 @@
   },
   {
    "slug": "50-3305",
-   "path": "50-3305",
+   "path": "5/50-3305",
    "id": "CRS AB 24.12.1992",
    "eli": null,
    "title": "Reglement zum Bundesgesetz über die Anschlussgleise",
@@ -6134,7 +6134,7 @@
   },
   {
    "slug": "50-5115",
-   "path": "50-5115",
+   "path": "5/50-5115",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Verkehrsgesetz",
@@ -6155,7 +6155,7 @@
   },
   {
    "slug": "60-1111-klwv",
-   "path": "60-1111-klwv",
+   "path": "6/60-1111-klwv",
    "id": null,
    "eli": null,
    "title": "Kantonale Landwirtschaftsverordnung",
@@ -6176,7 +6176,7 @@
   },
   {
    "slug": "60-1113-klwr",
-   "path": "60-1113-klwr",
+   "path": "6/60-1113-klwr",
    "id": null,
    "eli": null,
    "title": "Kantonales Landwirtschaftsreglement",
@@ -6197,7 +6197,7 @@
   },
   {
    "slug": "60-2111",
-   "path": "60-2111",
+   "path": "6/60-2111",
    "id": null,
    "eli": null,
    "title": "Veterinärverordnung",
@@ -6218,7 +6218,7 @@
   },
   {
    "slug": "60-2113",
-   "path": "60-2113",
+   "path": "6/60-2113",
    "id": "CRS AB 13.01.2017",
    "eli": null,
    "title": "Veterinärreglement",
@@ -6239,7 +6239,7 @@
   },
   {
    "slug": "60-3231-weinreglement",
-   "path": "60-3231-weinreglement",
+   "path": "6/60-3231-weinreglement",
    "id": "CRS AB 12.08.2011",
    "eli": null,
    "title": "Reglement über den Rebbau und die kontrollierte Ursprungsbezeichnung für Weine",
@@ -6260,7 +6260,7 @@
   },
   {
    "slug": "60-4111-lpv",
-   "path": "60-4111-lpv",
+   "path": "6/60-4111-lpv",
    "id": null,
    "eli": null,
    "title": "Verordnung zum Bundesgesetz über die landwirtschaftliche Pacht",
@@ -6281,7 +6281,7 @@
   },
   {
    "slug": "70-1103-bwv",
-   "path": "70-1103-bwv",
+   "path": "7/70-1103-bwv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Berufs- und Weiterbildung",
@@ -6302,7 +6302,7 @@
   },
   {
    "slug": "70-1105-bwr",
-   "path": "70-1105-bwr",
+   "path": "7/70-1105-bwr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Berufs- und Weiterbildung",
@@ -6323,7 +6323,7 @@
   },
   {
    "slug": "70-1107-bfsr",
-   "path": "70-1107-bfsr",
+   "path": "7/70-1107-bfsr",
    "id": null,
    "eli": null,
    "title": "Reglement über die Rechte und Pflichten der Lernenden an der Berufsfachschule",
@@ -6344,7 +6344,7 @@
   },
   {
    "slug": "70-1125",
-   "path": "70-1125",
+   "path": "7/70-1125",
    "id": null,
    "eli": null,
    "title": "Reglement über die Berufsmaturitätsschule",
@@ -6365,7 +6365,7 @@
   },
   {
    "slug": "70-1131",
-   "path": "70-1131",
+   "path": "7/70-1131",
    "id": null,
    "eli": null,
    "title": "Reglement über die Berufsvorbereitungsschule",
@@ -6386,7 +6386,7 @@
   },
   {
    "slug": "70-1211",
-   "path": "70-1211",
+   "path": "7/70-1211",
    "id": null,
    "eli": null,
    "title": "Reglement über das Messwesen",
@@ -6407,7 +6407,7 @@
   },
   {
    "slug": "70-1312-ukbv",
-   "path": "70-1312-ukbv",
+   "path": "7/70-1312-ukbv",
    "id": null,
    "eli": null,
    "title": "Verordnung über die Urner Kantonalbank",
@@ -6428,7 +6428,7 @@
   },
   {
    "slug": "70-1411",
-   "path": "70-1411",
+   "path": "7/70-1411",
    "id": null,
    "eli": null,
    "title": "Verordnung über das Reklamewesen",
@@ -6449,7 +6449,7 @@
   },
   {
    "slug": "70-1615-covid-19-hartefallreglement",
-   "path": "70-1615-covid-19-hartefallreglement",
+   "path": "7/70-1615-covid-19-hartefallreglement",
    "id": "CRS AB a.O. 10.02.2022",
    "eli": null,
    "title": "Reglement über die Umsetzung von Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie",
@@ -6470,7 +6470,7 @@
   },
   {
    "slug": "70-1621",
-   "path": "70-1621",
+   "path": "7/70-1621",
    "id": "CRS AB 20.04.1990",
    "eli": null,
    "title": "Verordnung über die steuerbegünstigten Arbeitsbeschaffungsreserven",
@@ -6491,7 +6491,7 @@
   },
   {
    "slug": "70-2115-gwr",
-   "path": "70-2115-gwr",
+   "path": "7/70-2115-gwr",
    "id": "CRS AB 06.01.2006",
    "eli": null,
    "title": "Reglement der Abgaben zum Gastwirtschaftsgesetz",
@@ -6512,7 +6512,7 @@
   },
   {
    "slug": "70-2117",
-   "path": "70-2117",
+   "path": "7/70-2117",
    "id": "CRS AB 16.07.2021",
    "eli": null,
    "title": "Reglement über die befristete Senkung der Abgaben zum Gastwirtschaftsgesetz",
@@ -6533,7 +6533,7 @@
   },
   {
    "slug": "70-2322-risikoaktivitatenreglement-riskr",
-   "path": "70-2322-risikoaktivitatenreglement-riskr",
+   "path": "7/70-2322-risikoaktivitatenreglement-riskr",
    "id": "CRS AB 30.08.2013",
    "eli": null,
    "title": "Einführungsreglement zum Bundesgesetz über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten",
@@ -6554,7 +6554,7 @@
   },
   {
    "slug": "70-2415-tourismusreglement-tourr",
-   "path": "70-2415-tourismusreglement-tourr",
+   "path": "7/70-2415-tourismusreglement-tourr",
    "id": "CRS AB 05.10.2012",
    "eli": null,
    "title": "Reglement über die Förderung des Tourismus",
@@ -6575,7 +6575,7 @@
   },
   {
    "slug": "70-2431-campingverordnung",
-   "path": "70-2431-campingverordnung",
+   "path": "7/70-2431-campingverordnung",
    "id": null,
    "eli": null,
    "title": "Verordnung über Errichtung und Betrieb von öffentlichen Zeltplätzen",
@@ -6596,7 +6596,7 @@
   },
   {
    "slug": "70-3121",
-   "path": "70-3121",
+   "path": "7/70-3121",
    "id": "CRS AB 08.08.2003",
    "eli": null,
    "title": "Reglement zum Bundesgesetz über das Gewerbe der Reisenden",
@@ -6617,7 +6617,7 @@
   },
   {
    "slug": "70-3915-geldspielverordnung-gsv",
-   "path": "70-3915-geldspielverordnung-gsv",
+   "path": "7/70-3915-geldspielverordnung-gsv",
    "id": "CRS AB 29.05.2020",
    "eli": null,
    "title": "Verordnung über Geldspiele",
@@ -6638,7 +6638,7 @@
   },
   {
    "slug": "70-3917-geldspielreglement-gsr",
-   "path": "70-3917-geldspielreglement-gsr",
+   "path": "7/70-3917-geldspielreglement-gsr",
    "id": null,
    "eli": null,
    "title": "Reglement über Geldspiele",
@@ -6659,7 +6659,7 @@
   },
   {
    "slug": "2-2235",
-   "path": "2-2235",
+   "path": "2/2-2235",
    "id": "CRS AB 06.05.1869",
    "eli": null,
    "title": "Leistung der Amtseide",
@@ -6680,7 +6680,7 @@
   },
   {
    "slug": "2-3121-go",
-   "path": "2-3121-go",
+   "path": "2/2-3121-go",
    "id": null,
    "eli": null,
    "title": "Geschäftsordnung des Landrats",
@@ -6701,7 +6701,7 @@
   },
   {
    "slug": "3-2101-rahmenvereinbarung-irv",
-   "path": "3-2101-rahmenvereinbarung-irv",
+   "path": "3/3-2101-rahmenvereinbarung-irv",
    "id": "CRS AB 24.02.2006, AB 29.06.2007",
    "eli": null,
    "title": "Rahmenvereinbarung für die interkantonale Zusammenarbeit mit Lastenausgleich",
@@ -6722,7 +6722,7 @@
   },
   {
    "slug": "3-2201",
-   "path": "3-2201",
+   "path": "3/3-2201",
    "id": "CRS AB 14.12.1950",
    "eli": null,
    "title": "Konkordat zwischen den Kantonen der Schweizerischen Eidgenossenschaft über den Ausschluss von Steuerabkommen vom 10. Dezember 1948",
@@ -6743,7 +6743,7 @@
   },
   {
    "slug": "3-2625",
-   "path": "3-2625",
+   "path": "3/3-2625",
    "id": "CRS AB 20.03.1975",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Salzverkauf in der Schweiz",
@@ -6764,7 +6764,7 @@
   },
   {
    "slug": "3-3111-ivob",
-   "path": "3-3111-ivob",
+   "path": "3/3-3111-ivob",
    "id": "CRS AB 24.06.2022",
    "eli": null,
    "title": "Interkantonale Vereinbarung über das öffentliche Beschaffungswesen",
@@ -6785,7 +6785,7 @@
   },
   {
    "slug": "3-3222",
-   "path": "3-3222",
+   "path": "3/3-3222",
    "id": "CRS AB 09.07.1931",
    "eli": null,
    "title": "Zuständigkeit für Festsetzung von Enteignungs-Entschädigungen",
@@ -6806,7 +6806,7 @@
   },
   {
    "slug": "3-8314",
-   "path": "3-8314",
+   "path": "3/3-8314",
    "id": "CRS BS 3 520",
    "eli": null,
    "title": "Übereinkunft betreffend die Polizeitransporte",
@@ -6827,7 +6827,7 @@
   },
   {
    "slug": "3-8317-polizeikonkordat-zentralschweiz",
-   "path": "3-8317-polizeikonkordat-zentralschweiz",
+   "path": "3/3-8317-polizeikonkordat-zentralschweiz",
    "id": "CRS AB 16.04.2010",
    "eli": null,
    "title": "Konkordat über die Grundlagen der Polizeizusammenarbeit in der Zentralschweiz",
@@ -6848,7 +6848,7 @@
   },
   {
    "slug": "3-8319",
-   "path": "3-8319",
+   "path": "3/3-8319",
    "id": "CRS AB 17.04.2009",
    "eli": null,
    "title": "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen",
@@ -6869,7 +6869,7 @@
   },
   {
    "slug": "3-8321",
-   "path": "3-8321",
+   "path": "3/3-8321",
    "id": "CRS AB 16.04.2004",
    "eli": null,
    "title": "Konkordat über Errichtung und Betrieb einer Interkantonalen Polizeischule Hitzkirch",
@@ -6890,7 +6890,7 @@
   },
   {
    "slug": "3-9322",
-   "path": "3-9322",
+   "path": "3/3-9322",
    "id": "CRS AB 19.10.1944",
    "eli": null,
    "title": "Konkordat über die Kosten des Strafvollzugs",
@@ -6911,7 +6911,7 @@
   },
   {
    "slug": "3-9324-strafvollzugskonkordat",
-   "path": "3-9324-strafvollzugskonkordat",
+   "path": "3/3-9324-strafvollzugskonkordat",
    "id": "CRS AB 01.12.2006",
    "eli": null,
    "title": "Konkordat über den Vollzug von Strafen und Massnahmen nach dem Schweizerischen Strafgesetzbuch und dem Recht der Kantone der Nordwest- und Innerschweiz",
@@ -6932,7 +6932,7 @@
   },
   {
    "slug": "3-9334",
-   "path": "3-9334",
+   "path": "3/3-9334",
    "id": "CRS AB 20.02.1987",
    "eli": null,
    "title": "Vereinbarung über die Mitbenutzung des Untersuchungs- und Strafgefängnisses des Kantons Nidwalden durch den Kanton Uri",
@@ -6953,7 +6953,7 @@
   },
   {
    "slug": "9-2119",
-   "path": "9-2119",
+   "path": "9/9-2119",
    "id": "CRS AB 11.01.2013",
    "eli": null,
    "title": "Tarifordnung der Kindes- und Erwachsenenschutzbehörde",
@@ -6974,7 +6974,7 @@
   },
   {
    "slug": "9-3102",
-   "path": "9-3102",
+   "path": "9/9-3102",
    "id": "CRS AB 24.12.2004",
    "eli": null,
    "title": "Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht",
@@ -6995,7 +6995,7 @@
   },
   {
    "slug": "9-3103",
-   "path": "9-3103",
+   "path": "9/9-3103",
    "id": "CRS AB 14.10.2005",
    "eli": null,
    "title": "Zentralschweizer BVG- und Stiftungsaufsicht (ZBSA): Ausführungsbestimmungen über die berufliche Vorsorge",
@@ -7016,7 +7016,7 @@
   },
   {
    "slug": "10-1131",
-   "path": "10-1131",
+   "path": "1/10-1131",
    "id": "CRS AB 11.03.1971",
    "eli": null,
    "title": "Konkordat über die Schulkoordination",
@@ -7037,7 +7037,7 @@
   },
   {
    "slug": "10-1315",
-   "path": "10-1315",
+   "path": "1/10-1315",
    "id": "CRS AB 29.03.1996",
    "eli": null,
    "title": "Kreditbeschluss zu einem Kantonsbeitrag für den Betrieb des Didaktischen Zentrums Uri",
@@ -7058,7 +7058,7 @@
   },
   {
    "slug": "10-1451",
-   "path": "10-1451",
+   "path": "1/10-1451",
    "id": null,
    "eli": null,
    "title": "Vorschriften über die Erziehung und Förderung der Volksschüler",
@@ -7079,7 +7079,7 @@
   },
   {
    "slug": "10-1613",
-   "path": "10-1613",
+   "path": "1/10-1613",
    "id": "CRS AB 21.04.2011",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Zusammenarbeit im Bereich der Sonderpädagogik",
@@ -7100,7 +7100,7 @@
   },
   {
    "slug": "10-2403-mar",
-   "path": "10-2403-mar",
+   "path": "1/10-2403-mar",
    "id": "CRS AB 10.01.2003",
    "eli": null,
    "title": "Verordnung des Bundesrates / Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen",
@@ -7121,7 +7121,7 @@
   },
   {
    "slug": "10-2911-hfsv",
-   "path": "10-2911-hfsv",
+   "path": "1/10-2911-hfsv",
    "id": "CRS, Beschluss vom 2012-03-22",
    "eli": null,
    "title": "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen",
@@ -7142,7 +7142,7 @@
   },
   {
    "slug": "10-2912",
-   "path": "10-2912",
+   "path": "1/10-2912",
    "id": "CRS AB 20.02.2015",
    "eli": null,
    "title": "Interkantonale Vereinbarung über den schweizerischen Hochschulbereich",
@@ -7163,7 +7163,7 @@
   },
   {
    "slug": "10-2915",
-   "path": "10-2915",
+   "path": "1/10-2915",
    "id": "CRS AB 09.03.2012",
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Vereinbarung",
@@ -7184,7 +7184,7 @@
   },
   {
    "slug": "10-2917",
-   "path": "10-2917",
+   "path": "1/10-2917",
    "id": "CRS (LU) G 2012 406",
    "eli": null,
    "title": "Zentralschweizer Fachhochschul-Verordnung",
@@ -7205,7 +7205,7 @@
   },
   {
    "slug": "10-3101",
-   "path": "10-3101",
+   "path": "1/10-3101",
    "id": "CRS AB 11.02.1994",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen",
@@ -7226,7 +7226,7 @@
   },
   {
    "slug": "10-5120",
-   "path": "10-5120",
+   "path": "1/10-5120",
    "id": "CRS AB 30.05.1968",
    "eli": null,
    "title": "Reservat für alpine Flora im Gebiet Waldnacht-Surenen",
@@ -7247,7 +7247,7 @@
   },
   {
    "slug": "10-5121",
-   "path": "10-5121",
+   "path": "1/10-5121",
    "id": null,
    "eli": null,
    "title": "Vollzugsbestimmungen betreffend Pflanzenschutz und Alpenblumenverkauf",
@@ -7268,7 +7268,7 @@
   },
   {
    "slug": "20-1103",
-   "path": "20-1103",
+   "path": "2/20-1103",
    "id": "CRS AB 30.04.1942",
    "eli": null,
    "title": "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen",
@@ -7289,7 +7289,7 @@
   },
   {
    "slug": "20-1511",
-   "path": "20-1511",
+   "path": "2/20-1511",
    "id": null,
    "eli": null,
    "title": "Interkantonale Vereinbarung über den Vollzug des Entsendegesetzes und des Bundesgesetzes gegen die Schwarzarbeit",
@@ -7310,7 +7310,7 @@
   },
   {
    "slug": "20-2205",
-   "path": "20-2205",
+   "path": "2/20-2205",
    "id": "CRS AB 22.09.2023",
    "eli": null,
    "title": "Pflegeheimliste für den Kanton Uri",
@@ -7331,7 +7331,7 @@
   },
   {
    "slug": "20-3231-psychiatriekonkordat",
-   "path": "20-3231-psychiatriekonkordat",
+   "path": "2/20-3231-psychiatriekonkordat",
    "id": "CRS AB 07.10.2016",
    "eli": null,
    "title": "Konkordat der Kantone Uri, Schwyz und Zug betreffs die psychiatrische Versorgung",
@@ -7352,7 +7352,7 @@
   },
   {
    "slug": "20-3235",
-   "path": "20-3235",
+   "path": "2/20-3235",
    "id": null,
    "eli": null,
    "title": "Spitalliste Akutsomatik und Rehabilitation des Kantons Uri",
@@ -7373,7 +7373,7 @@
   },
   {
    "slug": "20-3236",
-   "path": "20-3236",
+   "path": "2/20-3236",
    "id": null,
    "eli": null,
    "title": "Spitalliste Psychiatrie des Kantons Uri",
@@ -7394,7 +7394,7 @@
   },
   {
    "slug": "20-3237-weiterbildungsfinanzierung-wfv",
-   "path": "20-3237-weiterbildungsfinanzierung-wfv",
+   "path": "2/20-3237-weiterbildungsfinanzierung-wfv",
    "id": "CRS AB 17.02.2023",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Beiträge an die Spitäler zur Finanzierung der ärztlichen Weiterbildung",
@@ -7415,7 +7415,7 @@
   },
   {
    "slug": "20-3481-ivse",
-   "path": "20-3481-ivse",
+   "path": "2/20-3481-ivse",
    "id": "CRS AB 14.03.2008",
    "eli": null,
    "title": "Interkantonale Vereinbarung für soziale Einrichtungen",
@@ -7436,7 +7436,7 @@
   },
   {
    "slug": "30-2125-nareg-vo",
-   "path": "30-2125-nareg-vo",
+   "path": "3/30-2125-nareg-vo",
    "id": "CRS AB 14.07.2017",
    "eli": null,
    "title": "Verordnung zum Register über die Gesundheitsfachpersonen NAREG",
@@ -7457,7 +7457,7 @@
   },
   {
    "slug": "30-2315",
-   "path": "30-2315",
+   "path": "3/30-2315",
    "id": null,
    "eli": null,
    "title": "Konkordat betreffend das Laboratorium der Urkantone",
@@ -7478,7 +7478,7 @@
   },
   {
    "slug": "30-2317",
-   "path": "30-2317",
+   "path": "3/30-2317",
    "id": "CRS AB 05.02.2010",
    "eli": null,
    "title": "Ausführungsbestimmungen zum Konkordat betreffend das Laboratorium der Urkantone",
@@ -7499,7 +7499,7 @@
   },
   {
    "slug": "40-1117-ivhb",
-   "path": "40-1117-ivhb",
+   "path": "4/40-1117-ivhb",
    "id": "CRS AB 16.12.2011",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe",
@@ -7520,7 +7520,7 @@
   },
   {
    "slug": "40-1215",
-   "path": "40-1215",
+   "path": "4/40-1215",
    "id": "CRS AB 03.12.1982",
    "eli": null,
    "title": "Rahmenkredit für das Hochwasserschutz-Mehrjahresprogramm 1983–1992",
@@ -7541,7 +7541,7 @@
   },
   {
    "slug": "40-1216",
-   "path": "40-1216",
+   "path": "4/40-1216",
    "id": "CRS AB 06.11.1992",
    "eli": null,
    "title": "Beschluss über den Rahmenkredit für das Hochwasserschutzprogramm 1993",
@@ -7562,7 +7562,7 @@
   },
   {
    "slug": "40-1217",
-   "path": "40-1217",
+   "path": "4/40-1217",
    "id": "CRS AB 21.11.2008",
    "eli": null,
    "title": "Kreditbeschluss über den Rahmenkredit für das Hochwasserschutzprogramm Uri",
@@ -7583,7 +7583,7 @@
   },
   {
    "slug": "40-1218-ivrv",
-   "path": "40-1218-ivrv",
+   "path": "4/40-1218-ivrv",
    "id": "CRS AB 15.06.2007",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Regulierung des Abflusses des Vierwaldstättersees",
@@ -7604,7 +7604,7 @@
   },
   {
    "slug": "40-3231",
-   "path": "40-3231",
+   "path": "4/40-3231",
    "id": "CRS, Beschluss vom 1978-09-29",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Fischerei im Vierwaldstättersee",
@@ -7625,7 +7625,7 @@
   },
   {
    "slug": "40-3233",
-   "path": "40-3233",
+   "path": "4/40-3233",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen zur Vereinbarung über die Fischerei im Vierwaldstättersee",
@@ -7646,7 +7646,7 @@
   },
   {
    "slug": "40-3235",
-   "path": "40-3235",
+   "path": "4/40-3235",
    "id": "CRS AB 13.01.2006",
    "eli": null,
    "title": "Interkantonale Vereinbarung zwischen den Kantonen Uri und Glarus über die Ausübung der Fischerei im Staubecken des Fätschbachwerks auf dem Urnerboden",
@@ -7667,7 +7667,7 @@
   },
   {
    "slug": "40-7511",
-   "path": "40-7511",
+   "path": "4/40-7511",
    "id": "CRS AB 10.10.2003",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Gründung einer interkantonalen Umweltagentur",
@@ -7688,7 +7688,7 @@
   },
   {
    "slug": "50-1132",
-   "path": "50-1132",
+   "path": "5/50-1132",
    "id": "CRS, Beschluss vom 1962-07-02",
    "eli": null,
    "title": "Massnahmen gegen die Landzerstückelung im Zusammenhang mit dem Nationalstrassenbau",
@@ -7709,7 +7709,7 @@
   },
   {
    "slug": "50-1151",
-   "path": "50-1151",
+   "path": "5/50-1151",
    "id": null,
    "eli": null,
    "title": "Landratsbeschluss über die Klasseneinteilung der Strassen",
@@ -7730,7 +7730,7 @@
   },
   {
    "slug": "50-2101",
-   "path": "50-2101",
+   "path": "5/50-2101",
    "id": "CRS AB 03.10.1935",
    "eli": null,
    "title": "Vollzug des Bundesgesetzes über die Gewichtsbezeichnung an schweren, zur Verschiffung bestimmten Frachtstücken",
@@ -7751,7 +7751,7 @@
   },
   {
    "slug": "50-2211",
-   "path": "50-2211",
+   "path": "5/50-2211",
    "id": "CRS AB 20.02.1998",
    "eli": null,
    "title": "Interkantonale Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee",
@@ -7772,7 +7772,7 @@
   },
   {
    "slug": "50-4111",
-   "path": "50-4111",
+   "path": "5/50-4111",
    "id": null,
    "eli": null,
    "title": "Ausführungsbestimmungen zum Bundesgesetz über die Luftfahrt",
@@ -7793,7 +7793,7 @@
   },
   {
    "slug": "60-1131",
-   "path": "60-1131",
+   "path": "6/60-1131",
    "id": "CRS AB 08.12.1966",
    "eli": null,
    "title": "Konkordat betreffend die Schweizerische Hochschule für Landwirtschaft",
@@ -7814,7 +7814,7 @@
   },
   {
    "slug": "60-2131-alpfahrtsvorschriften",
-   "path": "60-2131-alpfahrtsvorschriften",
+   "path": "6/60-2131-alpfahrtsvorschriften",
    "id": "CRS AB 09.03.2012",
    "eli": null,
    "title": "Reglement über die Viehsömmerung",
@@ -7835,7 +7835,7 @@
   },
   {
    "slug": "70-1612-covid-19-hartefallerlass",
-   "path": "70-1612-covid-19-hartefallerlass",
+   "path": "7/70-1612-covid-19-hartefallerlass",
    "id": null,
    "eli": null,
    "title": "Erlass über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie",
@@ -7856,7 +7856,7 @@
   },
   {
    "slug": "70-1811-ivth",
-   "path": "70-1811-ivth",
+   "path": "7/70-1811-ivth",
    "id": "CRS AB 14.06.2002",
    "eli": null,
    "title": "Interkantonale Vereinbarung zum Abbau technischer Handelshemmnisse",
@@ -7877,7 +7877,7 @@
   },
   {
    "slug": "70-3911-gsk",
-   "path": "70-3911-gsk",
+   "path": "7/70-3911-gsk",
    "id": "CRS AB 29.05.2020",
    "eli": null,
    "title": "Konkordat Gesamtschweizerisches Geldspielkonkordat",
@@ -7898,7 +7898,7 @@
   },
   {
    "slug": "70-3912-ikv-2020",
-   "path": "70-3912-ikv-2020",
+   "path": "7/70-3912-ikv-2020",
    "id": "CRS AB 29.05.2020",
    "eli": null,
    "title": "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen",
