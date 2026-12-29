@@ -6,7 +6,7 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Uri: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-26 21:25 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2026-12-29 15:07 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
@@ -18,6 +18,14 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-uri-20261229t150720z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-uri-20261229t140730z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-uri-20261229t130725z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-uri-20261229t120846z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-uri-20261229t110731z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-uri-20261229t100722z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-uri-20261229t080855z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-29 05:21](checks/2026-12.md#ch-lexwork-uri-20261229t052106z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-uri-20261226t212519z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 08:10](checks/2026-12.md#ch-lexwork-uri-20261223t081004z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-uri-20261223t052038z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
@@ -122,11 +130,6 @@ Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.co
 | [2026-12-02 06:23](checks/2026-12.md#ch-lexwork-uri-20261202t062355z) | lexwork-uri | 64 | 0 | 0 | 0 | 1 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-01 06:49](checks/2026-12.md#ch-lexwork-uri-20261201t064951z) | lexwork-uri | 69 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-11-30 06:47](checks/2026-11.md#ch-lexwork-uri-20261130t064726z) | lexwork-uri | 114 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
-| [2026-11-29 06:40](checks/2026-11.md#ch-lexwork-uri-20261129t064004z) | lexwork-uri | 113 | 0 | 1 | 0 | 0 (0) | Änderungen gefunden `verify-differ` | [2](https://github.com/lexifina/switzerland-uri-law/compare/f625e607299c...5d73c1a1ce5c) |
-| [2026-11-28 08:17](checks/2026-11.md#ch-lexwork-uri-20261128t081757z) | lexwork-uri | 111 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
-| [2026-11-28 07:08](checks/2026-11.md#ch-lexwork-uri-20261128t070854z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-28 06:39](checks/2026-11.md#ch-lexwork-uri-20261128t063936z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
-| [2026-11-27 06:55](checks/2026-11.md#ch-lexwork-uri-20261127t065522z) | lexwork-uri | 105 | 0 | 0 | 0 | 0 (0) | keine Änderung | — |
 
 ## Selbst prüfen
 
