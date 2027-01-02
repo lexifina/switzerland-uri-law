@@ -435,11 +435,9 @@
   },
   "95-watch-2027-01-02.json": {
    "acts": [
-    "10-2201-stipendienverordnung",
-    "10-2205-stipendienreglement",
-    "3-2211-steuergesetz-stg"
+    "40-3111-jagdverordnung-kjsv"
    ],
-   "sha256": "01dde905e2f0573724ceed8e0d52a5e6eff230b69002dd0088eb2d9f17fecc9a"
+   "sha256": "44cdee7632231fcc306fee91074b1d6d5eafefc02edf4a9823751a4b33b0ef95"
   }
  },
  "schema": 1

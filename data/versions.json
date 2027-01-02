@@ -4557,16 +4557,25 @@
      "text_as_of": null,
      "units": 57,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3111/versions/1036",
-     "sha256": "72032209fbaa4dc0c6ebb63741126001dc1ba94b4f8193ee2221307053f22372"
+     "sha256": "3d4b756033500fc0b89e8033a79abd6c567bd311f29ceabee3c0e5eaf5f67d16"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 57,
+     "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3111/versions/1169",
+     "sha256": "59feffaff6e6b0f2ff71eb1a64f644e2bb2da1432a8986cb18935f7bacfab059"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
-     "units": 56,
+     "units": 58,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/40.3111",
-     "sha256": "1ccecf0dd0ad0bd8801898fc7c37526b794ea3b1b70601b39726ef4027529051"
+     "sha256": "5b1dcae1bd5409e40cc0addee4d5a112a4afbc4cec77e510e9996a620aa6c46b"
     }
    ]
   },
