@@ -8,7 +8,8 @@ Wie global-law misst, wie aktuell jedes Land ist: [global-law FRESHNESS.md](http
 
 ### Uri: Systematische Sammlung (rechtsbuch.ur.ch) · `switzerland/uri/acts`
 
-- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2026-12-10 00:44 UTC**.
-- Nicht veröffentlicht: 0 (—); ohne Grund: 0.
+- Die amtliche Quelle zuletzt gelesen und jede Vorschrift hier mit ihr abgeglichen: **2027-01-02 16:37 UTC**.
+- Vorschriften hier: 377; aktuell gegenüber der Quelle: 374; an der Quelle geändert seit der Fassung hier: 3; nicht mehr an der Quelle: 0.
+- Nicht veröffentlicht: 4 (von einer Prüfung zurückgehalten: 4); ohne Grund: 0.
 
 Im Einzelnen: [monitoring/](monitoring/README.md). Für Programme: [data/checks/latest.json](data/checks/latest.json).
