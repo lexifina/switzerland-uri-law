@@ -6,18 +6,19 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Uri: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2027-01-02 16:37 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 13 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 4 nicht veröffentlicht, davon 0 ohne Grund.
+**Letzte Prüfung:** 2027-01-02 16:57 UTC, Uri: Systematische Sammlung (rechtsbuch.ur.ch): 38 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 4 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Uri: Systematische Sammlung (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | täglich | 2027-01-02 16:37 UTC | keine Änderung | beobachtet |
+| [Uri: Systematische Sammlung (rechtsbuch.ur.ch)](https://rechtsbuch.ur.ch/) | `<act>/` | täglich | 2027-01-02 16:57 UTC | keine Änderung | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 16:56](checks/2027-01.md#ch-lexwork-uri-20270102t165630z) | lexwork-uri | 38 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
 | [2027-01-02 16:36](checks/2027-01.md#ch-lexwork-uri-20270102t163639z) | lexwork-uri | 13 | 0 | 0 | 0 | 4 (0) | keine Änderung | — |
 | [2027-01-02 15:07](checks/2027-01.md#ch-lexwork-uri-20270102t150734z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2027-01-02 14:07](checks/2027-01.md#ch-lexwork-uri-20270102t140759z) | lexwork-uri | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
