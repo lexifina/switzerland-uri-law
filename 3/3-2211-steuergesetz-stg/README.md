@@ -1,6 +1,6 @@
 # Gesetz über die direkten Steuern im Kanton Uri
 
-Steuergesetz, StG · 2 versions, from 2025-01-01 (latest in force: 2026-01-01) · <https://rechtsbuch.ur.ch/app/de/texts_of_law/3.2211>
+Steuergesetz, StG · 3 versions, from 2025-01-01 (latest in force: 2027-01-01) · <https://rechtsbuch.ur.ch/app/de/texts_of_law/3.2211>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -17,7 +17,7 @@ Steuergesetz, StG · 2 versions, from 2025-01-01 (latest in force: 2026-01-01) �
 | Artikel 11 | [art-011.md](art-011.md) | 0 |  |
 | Artikel 12 | [art-012.md](art-012.md) | 0 |  |
 | Artikel 13 | [art-013.md](art-013.md) | 0 |  |
-| Artikel 14 | [art-014.md](art-014.md) | 0 |  |
+| Artikel 14 | [art-014.md](art-014.md) | 1 | 2027-01-01 |
 | Artikel 15 | [art-015.md](art-015.md) | 0 |  |
 | Artikel 16 | [art-016.md](art-016.md) | 0 |  |
 | Artikel 17 | [art-017.md](art-017.md) | 0 |  |
@@ -33,10 +33,10 @@ Steuergesetz, StG · 2 versions, from 2025-01-01 (latest in force: 2026-01-01) �
 | Artikel 23 | [art-023.md](art-023.md) | 0 |  |
 | Artikel 24 | [art-024.md](art-024.md) | 0 |  |
 | Artikel 25 | [art-025.md](art-025.md) | 0 |  |
-| Artikel 26 | [art-026.md](art-026.md) | 0 |  |
+| Artikel 26 | [art-026.md](art-026.md) | 1 | 2027-01-01 |
 | Artikel 27 | [art-027.md](art-027.md) | 0 |  |
 | Artikel 28 | [art-028.md](art-028.md) | 0 |  |
-| Artikel 29 | [art-029.md](art-029.md) | 1 | 2026-01-01 |
+| Artikel 29 | [art-029.md](art-029.md) | 2 | 2027-01-01 |
 | Artikel 30 | [art-030.md](art-030.md) | 0 |  |
 | Artikel 31 | [art-031.md](art-031.md) | 0 |  |
 | Artikel 32 | [art-032.md](art-032.md) | 0 |  |
@@ -45,10 +45,10 @@ Steuergesetz, StG · 2 versions, from 2025-01-01 (latest in force: 2026-01-01) �
 | Artikel 35 | [art-035.md](art-035.md) | 0 |  |
 | Artikel 36 | [art-036.md](art-036.md) | 0 |  |
 | Artikel 37 | [art-037.md](art-037.md) | 0 |  |
-| Artikel 38 | [art-038.md](art-038.md) | 0 |  |
+| Artikel 38 | [art-038.md](art-038.md) | 1 | 2027-01-01 |
 | Artikel 39 | [art-039.md](art-039.md) | 0 |  |
 | Artikel 40 | [art-040.md](art-040.md) | 0 |  |
-| Artikel 41 | [art-041.md](art-041.md) | 1 | 2026-01-01 |
+| Artikel 41 | [art-041.md](art-041.md) | 2 | 2027-01-01 |
 | Artikel 42 | [art-042.md](art-042.md) | 0 |  |
 | Artikel 43 | [art-043.md](art-043.md) | 0 |  |
 | Artikel 44 | [art-044.md](art-044.md) | 0 |  |
@@ -64,7 +64,7 @@ Steuergesetz, StG · 2 versions, from 2025-01-01 (latest in force: 2026-01-01) �
 | Artikel 53 | [art-053.md](art-053.md) | 0 |  |
 | Artikel 54 | [art-054.md](art-054.md) | 0 |  |
 | Artikel 55 | [art-055.md](art-055.md) | 0 |  |
-| Artikel 56 | [art-056.md](art-056.md) | 1 | 2026-01-01 |
+| Artikel 56 | [art-056.md](art-056.md) | 2 | 2027-01-01 |
 | Artikel 57 | [art-057.md](art-057.md) | 0 |  |
 | Artikel 58 | [art-058.md](art-058.md) | 0 |  |
 | Artikel 59 | [art-059.md](art-059.md) | 0 |  |

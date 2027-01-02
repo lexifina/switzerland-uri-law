@@ -432,6 +432,14 @@
     "40-3111-jagdverordnung-kjsv"
    ],
    "sha256": "6c712086cce881b10ddde27efd1e151c4a01ea841b8d22246b51365629d5212a"
+  },
+  "95-watch-2027-01-02.json": {
+   "acts": [
+    "10-2201-stipendienverordnung",
+    "10-2205-stipendienreglement",
+    "3-2211-steuergesetz-stg"
+   ],
+   "sha256": "01dde905e2f0573724ceed8e0d52a5e6eff230b69002dd0088eb2d9f17fecc9a"
   }
  },
  "schema": 1

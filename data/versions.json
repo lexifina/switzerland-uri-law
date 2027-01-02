@@ -296,16 +296,25 @@
      "text_as_of": null,
      "units": 300,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2211/versions/1087",
-     "sha256": "0ca6d5270a820982006d76bed65e7f3bbff9f8a20b4e0df5ec6ed4088f4eaebb"
+     "sha256": "36391b422f69e07537e0bfb2b57d14498422a0b9b0812049360ec8e6a25b3126"
     },
     {
      "from": "2026-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 300,
+     "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2211/versions/1107",
+     "sha256": "74ceb453aca8211553fd024f4ad28177bb7e89ffc4805e38cd50be110e7db611"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 300,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/3.2211",
-     "sha256": "1946303b289712cfce38d8916a7ea43b25091fc48e1dfddf5663b747ee48cca1"
+     "sha256": "cd58863bf87fff41a83a76db59269050175bc6840c9f9fba50f1705a1aa1782f"
     }
    ]
   },
@@ -2822,12 +2831,21 @@
    "versions": [
     {
      "from": "2016-01-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 30,
+     "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2201/versions/553",
+     "sha256": "7f86307047add664ad485c872b03aa498803ef9b9b6227b12ea0c316f8cc43ee"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 30,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2201",
-     "sha256": "df3492ec4b9efe110711a8502112bfdf10abb7e59b202d8c18d7048f2c0ac286"
+     "sha256": "9d1d526233bb843b348419ecf286e434472d05b7351301005d97a249b539388f"
     }
    ]
   },
@@ -2839,12 +2857,21 @@
    "versions": [
     {
      "from": "2021-09-01",
+     "to": "2026-12-31",
+     "status": "replaced",
+     "text_as_of": null,
+     "units": 32,
+     "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2205/versions/554",
+     "sha256": "51681ff681c963c0a399eccba37e488bb5b84bac434ee5be0933912bf2b86fc3"
+    },
+    {
+     "from": "2027-01-01",
      "to": null,
      "status": "as captured",
      "text_as_of": null,
      "units": 32,
      "source_url": "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.2205",
-     "sha256": "24a29f8ed91899ce50e0c6c97acfb7c25e76420408fb7f7eed6e20c05a7d30ab"
+     "sha256": "b2e595e6cfd567ee18ac9213962b49e0f0126a9e5210df6d51412cab91b230ef"
     }
    ]
   },
